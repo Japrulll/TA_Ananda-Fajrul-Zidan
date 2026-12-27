@@ -461,38 +461,6 @@
       \verb https://arxiv.org/abs/2305.14314
       \endverb
     \endentry
-    \entry{duncan2010multiple}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=bc3a157dee9ed2f88c670d59d2dcff28}{%
-           family={Duncan},
-           familyi={D\bibinitperiod},
-           given={John},
-           giveni={J\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{fullhash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{fullhashraw}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{bibnamehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authorbibnamehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authornamehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authorfullhash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authorfullhashraw}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \field{sortinit}{D}
-      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Trends in Cognitive Sciences}
-      \field{number}{4}
-      \field{title}{The multiple-demand ({MD}) system of the primate brain: mental programs for intelligent behaviour}
-      \field{volume}{14}
-      \field{year}{2010}
-      \field{pages}{172\bibrangedash 179}
-      \range{pages}{8}
-    \endentry
     \entry{fedorenko2010new}{article}{}{}
       \name{author}{5}{}{%
         {{un=0,uniquepart=base,hash=2883dcbe4a01bec0eb4f678cf7a6098a}{%
@@ -594,41 +562,6 @@
       \field{year}{2024}
       \field{pages}{575\bibrangedash 586}
       \range{pages}{12}
-    \endentry
-    \entry{friederici2011brain}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=1c1a23141cccc6ebffd2cd769c3d5c5b}{%
-           family={Friederici},
-           familyi={F\bibinitperiod},
-           given={Angela\bibnamedelima D.},
-           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{1}{%
-        {American Physiological Society}%
-      }
-      \strng{namehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{fullhash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{fullhashraw}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{bibnamehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authorbibnamehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authornamehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authorfullhash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authorfullhashraw}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \field{sortinit}{F}
-      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Physiological Reviews}
-      \field{number}{4}
-      \field{title}{The brain basis of language processing: from structure to function}
-      \field{volume}{91}
-      \field{year}{2011}
-      \field{pages}{1357\bibrangedash 1392}
-      \range{pages}{36}
     \endentry
     \entry{goldstein2022shared}{article}{}{}
       \true{moreauthor}
@@ -2060,79 +1993,6 @@
       \verb{url}
       \verb https://www.scopus.com/pages/publications/85154607325?origin=resultslist
       \endverb
-    \endentry
-    \entry{vaswani2017attention}{article}{}{}
-      \name{author}{8}{}{%
-        {{un=0,uniquepart=base,hash=7f28e84700536646dd6620a0db07ad09}{%
-           family={Vaswani},
-           familyi={V\bibinitperiod},
-           given={Ashish},
-           giveni={A\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=62efade83d70f0323fe248755e6c90c5}{%
-           family={Shazeer},
-           familyi={S\bibinitperiod},
-           given={Noam},
-           giveni={N\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=06649ebab1ea5cac0250746a19764975}{%
-           family={Parmar},
-           familyi={P\bibinitperiod},
-           given={Niki},
-           giveni={N\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=831027ee0ebf22375e2a86afc1881909}{%
-           family={Uszkoreit},
-           familyi={U\bibinitperiod},
-           given={Jakob},
-           giveni={J\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=2fd2982e30ebcec93ec1cf76e0d797fd}{%
-           family={Jones},
-           familyi={J\bibinitperiod},
-           given={Llion},
-           giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=27b07e4eacbf4ef7a1438e3badb7dd8d}{%
-           family={Gomez},
-           familyi={G\bibinitperiod},
-           given={Aidan\bibnamedelima N.},
-           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=540fcd72e1fa4bbed46604f4e6cff817}{%
-           family={Kaiser},
-           familyi={K\bibinitperiod},
-           given={{Ł}ukasz},
-           giveni={Ł\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=95595a0fefb86187cbc36e551017d332}{%
-           family={Polosukhin},
-           familyi={P\bibinitperiod},
-           given={Illia},
-           giveni={I\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{ee273ab30cfb889666f8c4d806eb9ce7}
-      \strng{fullhash}{cb26e47f6b8133865271fc8483132297}
-      \strng{fullhashraw}{cb26e47f6b8133865271fc8483132297}
-      \strng{bibnamehash}{cb26e47f6b8133865271fc8483132297}
-      \strng{authorbibnamehash}{cb26e47f6b8133865271fc8483132297}
-      \strng{authornamehash}{ee273ab30cfb889666f8c4d806eb9ce7}
-      \strng{authorfullhash}{cb26e47f6b8133865271fc8483132297}
-      \strng{authorfullhashraw}{cb26e47f6b8133865271fc8483132297}
-      \field{sortinit}{V}
-      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Advances in Neural Information Processing Systems}
-      \field{title}{Attention Is All You Need}
-      \field{volume}{30}
-      \field{year}{2017}
-      \field{pages}{6000\bibrangedash 6010}
-      \range{pages}{11}
     \endentry
     \entry{williams-etal-2018-broad}{article}{}{}
       \name{author}{3}{}{%
@@ -2770,38 +2630,6 @@
       \verb https://arxiv.org/abs/2305.14314
       \endverb
     \endentry
-    \entry{duncan2010multiple}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=bc3a157dee9ed2f88c670d59d2dcff28}{%
-           family={Duncan},
-           familyi={D\bibinitperiod},
-           given={John},
-           giveni={J\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{fullhash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{fullhashraw}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{bibnamehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authorbibnamehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authornamehash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authorfullhash}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \strng{authorfullhashraw}{bc3a157dee9ed2f88c670d59d2dcff28}
-      \field{sortinit}{D}
-      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Trends in Cognitive Sciences}
-      \field{number}{4}
-      \field{title}{The multiple-demand ({MD}) system of the primate brain: mental programs for intelligent behaviour}
-      \field{volume}{14}
-      \field{year}{2010}
-      \field{pages}{172\bibrangedash 179}
-      \range{pages}{8}
-    \endentry
     \entry{fedorenko2010new}{article}{}{}
       \name{author}{5}{}{%
         {{un=0,uniquepart=base,hash=2883dcbe4a01bec0eb4f678cf7a6098a}{%
@@ -2903,41 +2731,6 @@
       \field{year}{2024}
       \field{pages}{575\bibrangedash 586}
       \range{pages}{12}
-    \endentry
-    \entry{friederici2011brain}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=1c1a23141cccc6ebffd2cd769c3d5c5b}{%
-           family={Friederici},
-           familyi={F\bibinitperiod},
-           given={Angela\bibnamedelima D.},
-           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{publisher}{1}{%
-        {American Physiological Society}%
-      }
-      \strng{namehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{fullhash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{fullhashraw}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{bibnamehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authorbibnamehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authornamehash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authorfullhash}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \strng{authorfullhashraw}{1c1a23141cccc6ebffd2cd769c3d5c5b}
-      \field{sortinit}{F}
-      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Physiological Reviews}
-      \field{number}{4}
-      \field{title}{The brain basis of language processing: from structure to function}
-      \field{volume}{91}
-      \field{year}{2011}
-      \field{pages}{1357\bibrangedash 1392}
-      \range{pages}{36}
     \endentry
     \entry{goldstein2022shared}{article}{}{}
       \true{moreauthor}
@@ -4369,79 +4162,6 @@
       \verb{url}
       \verb https://www.scopus.com/pages/publications/85154607325?origin=resultslist
       \endverb
-    \endentry
-    \entry{vaswani2017attention}{article}{}{}
-      \name{author}{8}{}{%
-        {{un=0,uniquepart=base,hash=7f28e84700536646dd6620a0db07ad09}{%
-           family={Vaswani},
-           familyi={V\bibinitperiod},
-           given={Ashish},
-           giveni={A\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=62efade83d70f0323fe248755e6c90c5}{%
-           family={Shazeer},
-           familyi={S\bibinitperiod},
-           given={Noam},
-           giveni={N\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=06649ebab1ea5cac0250746a19764975}{%
-           family={Parmar},
-           familyi={P\bibinitperiod},
-           given={Niki},
-           giveni={N\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=831027ee0ebf22375e2a86afc1881909}{%
-           family={Uszkoreit},
-           familyi={U\bibinitperiod},
-           given={Jakob},
-           giveni={J\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=2fd2982e30ebcec93ec1cf76e0d797fd}{%
-           family={Jones},
-           familyi={J\bibinitperiod},
-           given={Llion},
-           giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=27b07e4eacbf4ef7a1438e3badb7dd8d}{%
-           family={Gomez},
-           familyi={G\bibinitperiod},
-           given={Aidan\bibnamedelima N.},
-           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=540fcd72e1fa4bbed46604f4e6cff817}{%
-           family={Kaiser},
-           familyi={K\bibinitperiod},
-           given={{Ł}ukasz},
-           giveni={Ł\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=95595a0fefb86187cbc36e551017d332}{%
-           family={Polosukhin},
-           familyi={P\bibinitperiod},
-           given={Illia},
-           giveni={I\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{ee273ab30cfb889666f8c4d806eb9ce7}
-      \strng{fullhash}{cb26e47f6b8133865271fc8483132297}
-      \strng{fullhashraw}{cb26e47f6b8133865271fc8483132297}
-      \strng{bibnamehash}{cb26e47f6b8133865271fc8483132297}
-      \strng{authorbibnamehash}{cb26e47f6b8133865271fc8483132297}
-      \strng{authornamehash}{ee273ab30cfb889666f8c4d806eb9ce7}
-      \strng{authorfullhash}{cb26e47f6b8133865271fc8483132297}
-      \strng{authorfullhashraw}{cb26e47f6b8133865271fc8483132297}
-      \field{sortinit}{V}
-      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Advances in Neural Information Processing Systems}
-      \field{title}{Attention Is All You Need}
-      \field{volume}{30}
-      \field{year}{2017}
-      \field{pages}{6000\bibrangedash 6010}
-      \range{pages}{11}
     \endentry
     \entry{williams-etal-2018-broad}{article}{}{}
       \name{author}{3}{}{%

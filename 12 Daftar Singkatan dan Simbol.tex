@@ -1,0 +1,136 @@
+% ============================================================================================
+% DAFTAR SINGKATAN DAN SIMBOL (gabungan, 2 halaman). FILE INI DIHASILKAN OTOMATIS; halaman pemakaian pertama
+% diambil dengan \pageref dari penanda \label{ab:...} dan \label{sy:...} yang tersisip di Bab I--V (kompilasi 2 kali).
+% Preamble yang dibutuhkan: \usepackage{multicol}
+% Pemakaian: \input{Daftar_Singkatan_dan_Simbol} menggantikan \chapter*{DAFTAR SINGKATAN} dan \chapter*{DAFTAR SIMBOL}.
+% Jika template memakai perintah judul front matter lain, ganti baris \chapter* di bawah.
+% ============================================================================================
+\chapter*{DAFTAR SINGKATAN DAN SIMBOL}
+\addcontentsline{toc}{chapter}{DAFTAR SINGKATAN DAN SIMBOL}
+
+% daftar ringkas: label kiri, deskripsi kanan, tanpa jarak antarbutir
+\newenvironment{daftarringkas}[1]
+  {\begin{list}{}{\setlength{\labelwidth}{#1}\setlength{\leftmargin}{\dimexpr#1+0.35em\relax}%
+    \setlength{\labelsep}{0.35em}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}%
+    \renewcommand{\makelabel}[1]{\hfil##1}\raggedright}}
+  {\end{list}}
+% butir dengan halaman pertama muncul di ujung kanan baris terakhir
+\newcommand{\hlm}[1]{\nolinebreak[4]\hspace*{0.6em}\hfill\mbox{\textbf{\pageref{#1}}}}
+
+{\footnotesize\linespread{1}\selectfont
+\setlength{\columnsep}{0.7cm}
+
+\begin{center}\textbf{Singkatan}\end{center}
+\vspace{-0.6em}
+\noindent\textit{Angka tebal di ujung kanan adalah halaman pemakaian pertama.}\par\smallskip
+\begin{multicols}{2}
+\begin{daftarringkas}{1.7cm}
+\item[ANN] \textit{Artificial Neural Network}\hlm{ab:ANN}
+\item[ATL] \textit{Anterior Temporal Lobe}\hlm{ab:ATL}
+\item[BA] \textit{Brodmann Area}\hlm{ab:BA}
+\item[BERT] \textit{Bidirectional Encoder Representations from Transformers}\hlm{ab:BERT}
+\item[BIDS] \textit{Brain Imaging Data Structure}\hlm{ab:BIDS}
+\item[BOLD] \textit{Blood-Oxygen-Level-Dependent}\hlm{ab:BOLD}
+\item[CKA] \textit{Centered Kernel Alignment}\hlm{ab:CKA}
+\item[COM] \textit{Center of Mass}\hlm{ab:COM}
+\item[FDR] \textit{False Discovery Rate}\hlm{ab:FDR}
+\item[FIR] \textit{Finite Impulse Response}\hlm{ab:FIR}
+\item[fMRI] \textit{functional Magnetic Resonance Imaging}\hlm{ab:fMRI}
+\item[FT] \textit{Fine-Tuning}\hlm{ab:FT}
+\item[GLUE] \textit{General Language Understanding Evaluation}\hlm{ab:GLUE}
+\item[GPT] \textit{Generative Pre-trained Transformer}\hlm{ab:GPT}
+\item[GPU] \textit{Graphics Processing Unit}\hlm{ab:GPU}
+\item[iEEG] \textit{Intracranial Electroencephalography}\hlm{ab:iEEG}
+\item[IFG] \textit{Inferior Frontal Gyrus}\hlm{ab:IFG}
+\item[ITG] \textit{Inferior Temporal Gyrus}\hlm{ab:ITG}
+\item[LLM] \textit{Large Language Model}\hlm{ab:LLM}
+\item[LM] \textit{Language Modeling}\hlm{ab:LM}
+\item[LoRA] \textit{Low-Rank Adaptation}\hlm{ab:LoRA}
+\item[mBERT] \textit{Multilingual BERT}\hlm{ab:mBERT}
+\item[MEG] \textit{Magnetoencephalography}\hlm{ab:MEG}
+\item[MGN] \textit{Medial Geniculate Nucleus}\hlm{ab:MGN}
+\item[MMLU] \textit{Massive Multitask Language Understanding}\hlm{ab:MMLU}
+\item[MNLI] \textit{Multi-Genre Natural Language Inference}\hlm{ab:MNLI}
+\item[MSE] \textit{Mean Squared Error}\hlm{ab:MSE}
+\item[MTG] \textit{Middle Temporal Gyrus}\hlm{ab:MTG}
+\item[NLP] \textit{Natural Language Processing}\hlm{ab:NLP}
+\item[NT-Xent] \textit{Normalized Temperature-Scaled Cross-Entropy}\hlm{ab:NTXent}
+\item[PCA] \textit{Principal Component Analysis}\hlm{ab:PCA}
+\item[PEFT] \textit{Parameter-Efficient Fine-Tuning}\hlm{ab:PEFT}
+\item[PPL] \textit{Perplexity}\hlm{ab:PPL}
+\item[QLoRA] \textit{Quantized Low-Rank Adaptation}\hlm{ab:QLoRA}
+\item[RAM] \textit{Random Access Memory}\hlm{ab:RAM}
+\item[ROI] \textit{Region of Interest}\hlm{ab:ROI}
+\item[RSA] \textit{Representational Similarity Analysis}\hlm{ab:RSA}
+\item[RTE] \textit{Recognizing Textual Entailment}\hlm{ab:RTE}
+\item[Spt] \textit{Sylvian parietal-temporal}\hlm{ab:Spt}
+\item[STS] \textit{Superior Temporal Sulcus}\hlm{ab:STS}
+\item[STS-B] \textit{Semantic Textual Similarity Benchmark}\hlm{ab:STSB}
+\item[TR] \textit{Repetition Time}\hlm{ab:TR}
+\item[VRAM] \textit{Video Random Access Memory}\hlm{ab:VRAM}
+\item[WiC] \textit{Word-in-Context}\hlm{ab:WiC}
+\item[WNLI] \textit{Winograd Natural Language Inference}\hlm{ab:WNLI}
+\end{daftarringkas}
+\end{multicols}
+
+\clearpage
+\begin{center}\textbf{Simbol}\end{center}
+\vspace{-0.6em}
+\begin{multicols}{2}
+\begin{daftarringkas}{2.0cm}
+\item[$\alpha$] faktor skala pembaruan LoRA; tingkat signifikansi uji\hlm{sy:alpha}
+\item[$\beta$] koefisien bobot objektif sinyal otak pada \textit{loss} gabungan\hlm{sy:beta}
+\item[$\Delta_\ell$] perubahan representasi lapisan $\ell$ berbasis CKA ($1-\mathrm{CKA}$)\hlm{sy:dell}
+\item[$\Delta s_{\ell,q}$] selisih \textit{brain score} sesudah dan sebelum \textit{tuning} pada $\ell$, $q$\hlm{sy:dsl}
+\item[$\Delta W$] pembaruan bobot berperingkat rendah pada LoRA\hlm{sy:dW}
+\item[$\theta$] parameter model bahasa\hlm{sy:theta}
+\item[$\lambda$] parameter regularisasi regresi \textit{ridge}\hlm{sy:lambda}
+\item[$\lambda_g$] regularisasi kelompok fitur ke-$g$ pada \textit{banded ridge}\hlm{sy:lambdag}
+\item[$\rho_v$] korelasi Pearson prediksi dan respons asli, \textit{voxel} $v$\hlm{sy:rho}
+\item[$\rho_v^{\text{norm}}$] $\rho_v$ dinormalisasi \textit{noise ceiling}\hlm{sy:rhonorm}
+\item[$\tau$] temperatur pada NT-Xent\hlm{sy:tau}
+\item[$c_v$] \textit{noise ceiling} pada \textit{voxel} $v$\hlm{sy:cv}
+\item[$c^*$] kandidat jawaban terpilih\hlm{sy:cstar}
+\item[$d$, $k$] dimensi masukan dan keluaran matriks bobot\hlm{sy:dkdim}
+\item[$d_k$] dimensi vektor \textit{key} pada \textit{scaled dot-product attention}\hlm{sy:dk}
+\item[$d_q$] jarak kortikal atau urutan hierarki ROI $q$\hlm{sy:dq}
+\item[$f$] porsi variansi keselarasan yang dijelaskan fitur tingkat rendah\hlm{sy:f}
+\item[$\ell$, $\ell^*$] indeks lapisan; lapisan tengah target (LoRA pada $\ell \le \ell^*$)\hlm{sy:ell}
+\item[$N$] jumlah token korpus uji (atau partisipan/lapisan)\hlm{sy:N}
+\item[$N_b$] ukuran \textit{batch}\hlm{sy:Nb}
+\item[$N_{\text{kondisi}}$ dkk.] jumlah kondisi, $\beta$, objektif, dan \textit{seed} (anggaran GPU)\hlm{sy:Nk}
+\item[$p$] dimensi fitur berpenundaan; nilai-$p$ uji statistik\hlm{sy:p}
+\item[$q$] indeks ROI; ambang koreksi FDR\hlm{sy:q}
+\item[$r$] peringkat (\textit{rank}) dekomposisi LoRA\hlm{sy:r}
+\item[$R^2_{\text{rendah}}$, $R^2_{\text{gabungan}}$] determinasi fitur tingkat rendah dan model gabungan\hlm{sy:R2}
+\item[$s_{\ell,q}$, $\tilde{s}_{\ell,q}$] \textit{brain score} lapisan $\ell$, ROI $q$; versi ternormalisasi\hlm{sy:sq}
+\item[$t$, $T$] indeks dan jumlah titik waktu (TR)\hlm{sy:t}
+\item[$t^{(m)}_{\text{run}}$] durasi satu \textit{run} pada model $m$\hlm{sy:trun}
+\item[$T_{\text{total}}$, $T_{\text{eval}}$] total anggaran waktu GPU dan waktu evaluasi\hlm{sy:Ttot}
+\item[$v$, $V$] indeks dan jumlah \textit{voxel}\hlm{sy:V}
+\item[$A$, $B$] matriks faktor berperingkat rendah pada LoRA\hlm{sy:A}
+\item[$\mathcal{C}$] himpunan kandidat jawaban pilihan ganda\hlm{sy:C}
+\item[$D$, $d_t$] korpus uji \textit{perplexity} dan token ke-$t$\hlm{sy:D}
+\item[$h_k^{(\ell^*)}$] \textit{hidden state} lapisan $\ell^*$, token terakhir kata $k$\hlm{sy:hk}
+\item[$Q$, $K$] matriks \textit{query} dan \textit{key} ($V$: \textit{value})\hlm{sy:Q}
+\item[$W_0$, $W_{\text{baru}}$] bobot awal beku dan bobot efektif ($W_0 + \Delta W$)\hlm{sy:W0}
+\item[$W^Q_i$, $W^K_i$, $W^V_i$, $W^O$] proyeksi \textit{query}, \textit{key}, \textit{value} per \textit{head} dan keluaran atensi\hlm{sy:WQ}
+\item[$\hat{W}$] bobot estimasi \textit{ridge}\hlm{sy:What}
+\item[$x_t$, $X_t^{\text{delay}}$] fitur TR ke-$t$ dan versi berpenundaan FIR\hlm{sy:xt}
+\item[$X$, $Y$] fitur berpenundaan dan respons BOLD; juga representasi CKA\hlm{sy:X}
+\item[$X_\ell^{\text{awal}}$, $X_\ell^{\text{tuned}}$] representasi lapisan $\ell$ sebelum/sesudah \textit{tuning}\hlm{sy:Xawal}
+\item[$\mathrm{COM}_q$] pusat massa lapisan pada ROI $q$\hlm{sy:COM}
+\item[$W_p$, $b$] bobot dan bias kepala proyeksi linear ke ruang \textit{voxel}\hlm{sy:Wp}
+\item[$h$, $L$] jumlah \textit{attention head} dan jumlah lapisan model\hlm{sy:h}
+\item[$y_t$, $\hat{y}_t$, $\bar{y}_v$] respons BOLD asli, prediksi, dan rata-rata temporal asli\hlm{sy:ybar}
+\item[$\mathcal{L}_{\text{LM}}$, $\mathcal{L}_{\text{otak}}$, $\mathcal{L}_{\text{total}}$] objektif \textit{cross-entropy} kata berikutnya, objektif otak, dan objektif gabungan\hlm{sy:Ltotal}
+\item[$H$] skor keselarasan hierarki\hlm{sy:H}
+\item[$H_0$, $H_1$] hipotesis nol dan alternatif\hlm{sy:H0}
+\item[$\mathcal{L}_{\text{cos}}$, $\mathcal{L}_{\text{MSE}}$, $\mathcal{L}_{\text{NT-Xent}}$] objektif \textit{cosine}, MSE, dan NT-Xent\hlm{sy:Lmse}
+\item[$\text{PPL}(D)$] \textit{perplexity} pada korpus $D$\hlm{sy:PPL}
+\item[$\mathrm{CKA}(X,Y)$] CKA linear antara $X$ dan $Y$\hlm{sy:CKAxy}
+\item[$\mathrm{corr}$, $\mathrm{sim}$] korelasi Pearson dan kemiripan kosinus\hlm{sy:sim}
+\item[$\lVert\cdot\rVert$, $(\cdot)^{\top}$, $\arg\max$] norma; transpos dan invers; argumen pemaksimal\hlm{sy:top}
+\end{daftarringkas}
+\end{multicols}
+}

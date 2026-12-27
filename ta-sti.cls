@@ -6,7 +6,8 @@
 \ProcessOptions\relax
 
 % Load the base class
-\LoadClass[12pt,a4paper]{book}
+% \LoadClass[12pt,a4paper]{book}
+\LoadClass[12pt,a4paper,oneside,openany]{book}
 
 % --- Main packages ---
 \RequirePackage[utf8]{inputenc} % for UTF-8 encoding

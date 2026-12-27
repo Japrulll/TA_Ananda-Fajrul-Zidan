@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.23)  16 NOV 2026 12:58
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.23)  26 DEC 2026 00:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1044,7 +1044,7 @@ Package biblatex Info: ... and expl3
 sty
 Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
 ))
-Package hyperref Info: Option `colorlinks' set `true' on input line 93.
+Package hyperref Info: Option `colorlinks' set `true' on input line 94.
 \c@myequations=\count517
 \cftbeforemyequationsskip=\skip138
 \cftmyequationsindent=\skip139
@@ -1401,11 +1401,82 @@ Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@dima=\skip144
 \bigstrutjot=\dimen330
 )
+(C:\Users\ASUS\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.sty
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count542
+\mult@box=\box85
+\multicol@leftmargin=\dimen331
+\c@unbalance=\count543
+\c@collectmore=\count544
+\doublecol@number=\count545
+\multicoltolerance=\count546
+\multicolpretolerance=\count547
+\full@width=\dimen332
+\page@free=\dimen333
+\premulticols=\dimen334
+\postmulticols=\dimen335
+\multicolsep=\skip145
+\multicolbaselineskip=\skip146
+\partial@page=\box86
+\last@line=\box87
+\mc@boxedresult=\box88
+\maxbalancingoverflow=\dimen336
+\mult@rightbox=\box89
+\mult@grightbox=\box90
+\mult@firstbox=\box91
+\mult@gfirstbox=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\@tempa=\box99
+\@tempa=\box100
+\@tempa=\box101
+\@tempa=\box102
+\@tempa=\box103
+\@tempa=\box104
+\@tempa=\box105
+\@tempa=\box106
+\@tempa=\box107
+\@tempa=\box108
+\@tempa=\box109
+\@tempa=\box110
+\@tempa=\box111
+\@tempa=\box112
+\@tempa=\box113
+\@tempa=\box114
+\@tempa=\box115
+\@tempa=\box116
+\@tempa=\box117
+\@tempa=\box118
+\@tempa=\box119
+\@tempa=\box120
+\@tempa=\box121
+\@tempa=\box122
+\@tempa=\box123
+\@tempa=\box124
+\@tempa=\box125
+\@tempa=\box126
+\@tempa=\box127
+\@tempa=\box128
+\c@minrows=\count548
+\c@columnbadness=\count549
+\c@finalcolumnbadness=\count550
+\last@try=\dimen337
+\multicolovershoot=\dimen338
+\multicolundershoot=\dimen339
+\mult@nat@firstbox=\box129
+\colbreak@box=\box130
+\mc@col@check@num=\count551
+\g__mc_curr_col_int=\count552
+)
 (C:\Users\ASUS\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
 Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
 \everycr=\toks52
-\minrowclearance=\skip145
-\rownum=\count542
+\minrowclearance=\skip147
+\rownum=\count553
 )
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
@@ -1413,32 +1484,32 @@ Package csquotes Info: Adjusting default style.
 
 
 Package csquotes Warning: No style for language 'indonesian'.
-(csquotes)                Using fallback style on input line 9.
+(csquotes)                Using fallback style on input line 10.
 
 Package csquotes Info: Redefining alias 'default' -> 'fallback'.
 (ProposalTA.aux)
 \openout1 = `ProposalTA.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -1446,63 +1517,63 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 9.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 9.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 9.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 9.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 9.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 9.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 9.
-LaTeX Font Info:    Redeclaring math accent \check on input line 9.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 9.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 9.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 9.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 9.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 9.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 10.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 10.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 10.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 10.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 10.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 10.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 10.
+LaTeX Font Info:    Redeclaring math accent \check on input line 10.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 10.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 10.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 10.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 10.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 10.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 9.
+(Font)              `operators' in the math version `normal' on input line 10.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 9
-.
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 1
+0.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 9.
+(Font)              `operators' in the math version `bold' on input line 10.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
-9.
+10.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
-input line 9.
+input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
- 9.
+ 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
-9.
+10.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 9.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 9.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 10.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
-input line 9.
+input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
-e 9.
+e 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 9.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 9.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 10.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: floatrow package is loaded.
@@ -1522,11 +1593,11 @@ Package caption Info: End \AtBeginDocument code.
 y
 Package: fr-longtable 2007/11/28 v0.1b (beta) floatrow: additions for longtable
 
-\flrow@LT@lasthead=\box85
-\flrow@LT@prelastfoot=\box86
-\c@FBLTpage=\count543
+\flrow@LT@lasthead=\box131
+\flrow@LT@prelastfoot=\box132
+\c@FBLTpage=\count554
 )
-\c@lstlisting=\count544
+\c@lstlisting=\count555
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1535,7 +1606,7 @@ Package: fr-longtable 2007/11/28 v0.1b (beta) floatrow: additions for longtable
 * paper: a4paper
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: twoside 
+* modes: 
 * h-part:(L,W,R)=(113.81102pt, 398.3386pt, 85.35826pt)
 * v-part:(T,H,B)=(85.35826pt, 674.33032pt, 85.35826pt)
 * \paperwidth=597.50787pt
@@ -1543,13 +1614,13 @@ Package: fr-longtable 2007/11/28 v0.1b (beta) floatrow: additions for longtable
 * \textwidth=398.3386pt
 * \textheight=674.33032pt
 * \oddsidemargin=41.54103pt
-* \evensidemargin=13.08827pt
+* \evensidemargin=41.54103pt
 * \topmargin=-18.78552pt
 * \headheight=12.0pt
 * \headsep=19.8738pt
 * \topskip=12.0pt
 * \footskip=30.0pt
-* \marginparwidth=88.0pt
+* \marginparwidth=38.0pt
 * \marginparsep=7.0pt
 * \columnsep=10.0pt
 * \skip\footins=10.8pt plus 4.0pt minus 2.0pt
@@ -1557,18 +1628,18 @@ Package: fr-longtable 2007/11/28 v0.1b (beta) floatrow: additions for longtable
 * \voffset=0.0pt
 * \mag=1000
 * \@twocolumnfalse
-* \@twosidetrue
-* \@mparswitchtrue
+* \@twosidefalse
+* \@mparswitchfalse
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 9.
-Package microtype Info: Applying patch `item' on input line 9.
-Package microtype Info: Applying patch `toc' on input line 9.
-Package microtype Info: Applying patch `eqnum' on input line 9.
-Package microtype Info: Applying patch `footnote' on input line 9.
-Package microtype Info: Applying patch `verbatim' on input line 9.
-LaTeX Info: Redefining \microtypesetup on input line 9.
+LaTeX Info: Redefining \microtypecontext on input line 10.
+Package microtype Info: Applying patch `item' on input line 10.
+Package microtype Info: Applying patch `toc' on input line 10.
+Package microtype Info: Applying patch `eqnum' on input line 10.
+Package microtype Info: Applying patch `footnote' on input line 10.
+Package microtype Info: Applying patch `verbatim' on input line 10.
+LaTeX Info: Redefining \microtypesetup on input line 10.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -1578,7 +1649,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `TimesNewRoman' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package hyperref Info: Link coloring ON on input line 9.
+Package hyperref Info: Link coloring ON on input line 10.
 (ProposalTA.out) (ProposalTA.out)
 \@outlinefile=\write5
 \openout5 = `ProposalTA.out'.
@@ -1641,8 +1712,8 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'ProposalTA.bbl' found.
  (ProposalTA.bbl)
-Package biblatex Info: Reference section=0 on input line 9.
-Package biblatex Info: Reference segment=0 on input line 9.
+Package biblatex Info: Reference section=0 on input line 10.
+Package biblatex Info: Reference segment=0 on input line 10.
  (1 Halaman Judul.tex
 File: images/ganesha.jpg Graphic file (type bmp)
 <images/ganesha.jpg>
@@ -1657,9 +1728,7 @@ Package datetime2 Warning: Region `bahasai' has ignored
 
 
 
-]) (2 Lembar Pengesahan.tex [2
-
-]) (3 Pernyataan Orisinalitas.tex [3] [4
+]) (2 Lembar Pengesahan.tex) (3 Pernyataan Orisinalitas.tex [1
 
 ]
 Underfull \hbox (badness 10000) in paragraph at lines 10--14
@@ -1687,7 +1756,7 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 ))
-(3a Deklarasi Penggunaan AI.tex [5] [6
+(3a Deklarasi Penggunaan AI.tex [2
 
 ]
 Overfull \hbox (1.89388pt too wide) in paragraph at lines 23--23
@@ -1729,13 +1798,15 @@ Underfull \hbox (badness 10000) in paragraph at lines 27--29
 
  []
 
-) [7]
+) [3
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: xetex
 * paper: a4paper
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: twoside 
+* modes: 
 * h-part:(L,W,R)=(113.81102pt, 398.3386pt, 85.35826pt)
 * v-part:(T,H,B)=(85.35826pt, 674.33032pt, 85.35826pt)
 * \paperwidth=597.50787pt
@@ -1743,13 +1814,13 @@ Underfull \hbox (badness 10000) in paragraph at lines 27--29
 * \textwidth=398.3386pt
 * \textheight=674.33032pt
 * \oddsidemargin=41.54103pt
-* \evensidemargin=13.08827pt
+* \evensidemargin=41.54103pt
 * \topmargin=-18.78552pt
 * \headheight=12.0pt
 * \headsep=19.8738pt
 * \topskip=12.0pt
 * \footskip=30.0pt
-* \marginparwidth=88.0pt
+* \marginparwidth=38.0pt
 * \marginparsep=7.0pt
 * \columnsep=10.0pt
 * \skip\footins=10.8pt plus 4.0pt minus 2.0pt
@@ -1757,59 +1828,51 @@ Underfull \hbox (badness 10000) in paragraph at lines 27--29
 * \voffset=0.0pt
 * \mag=1000
 * \@twocolumnfalse
-* \@twosidetrue
-* \@mparswitchtrue
+* \@twosidefalse
+* \@mparswitchfalse
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- (6 Daftar Isi.tex [8
+ (6 Daftar Isi.tex (ProposalTA.toc [4
 
 
-] (ProposalTA.toc
-Underfull \vbox (badness 3690) has occurred while \output is active []
-
- [9]
-Overfull \hbox (0.58832pt too wide) detected at line 57
+]
+Overfull \hbox (0.58832pt too wide) detected at line 55
 \TU/TimesNewRoman(0)/m/n/12 III.3.1.1 
  []
 
 
-Overfull \hbox (0.58832pt too wide) detected at line 58
+Overfull \hbox (0.58832pt too wide) detected at line 56
 \TU/TimesNewRoman(0)/m/n/12 III.3.1.2 
  []
 
 
-Overfull \hbox (0.58832pt too wide) detected at line 59
+Overfull \hbox (0.58832pt too wide) detected at line 57
 \TU/TimesNewRoman(0)/m/n/12 III.3.1.3 
  []
 
 
-Overfull \hbox (0.58832pt too wide) detected at line 60
-\TU/TimesNewRoman(0)/m/n/12 III.3.1.4 
- []
-
-
-Overfull \hbox (0.58832pt too wide) detected at line 62
+Overfull \hbox (0.58832pt too wide) detected at line 59
 \TU/TimesNewRoman(0)/m/n/12 III.3.2.1 
  []
 
 
-Overfull \hbox (0.58832pt too wide) detected at line 63
+Overfull \hbox (0.58832pt too wide) detected at line 60
 \TU/TimesNewRoman(0)/m/n/12 III.3.2.2 
  []
 
 
-Overfull \hbox (0.58832pt too wide) detected at line 64
+Overfull \hbox (0.58832pt too wide) detected at line 61
 \TU/TimesNewRoman(0)/m/n/12 III.3.2.3 
  []
 
 
-Overfull \hbox (0.58832pt too wide) detected at line 65
+Overfull \hbox (0.58832pt too wide) detected at line 62
 \TU/TimesNewRoman(0)/m/n/12 III.3.2.4 
  []
 
 
-Overfull \hbox (0.58832pt too wide) detected at line 66
+Overfull \hbox (0.58832pt too wide) detected at line 63
 \TU/TimesNewRoman(0)/m/n/12 III.3.2.5 
  []
 
@@ -1817,834 +1880,492 @@ Overfull \hbox (0.58832pt too wide) detected at line 66
 \tf@toc=\write6
 \openout6 = `ProposalTA.toc'.
 
-) (7 Daftar Gambar.tex [10] (ProposalTA.lof)
+) (7 Daftar Gambar.tex [5] (ProposalTA.lof)
 \tf@lof=\write7
 \openout7 = `ProposalTA.lof'.
 
-) (8 Daftar Tabel.tex [11
+) (8 Daftar Tabel.tex [6
 
 ]
-[12
-
-] (ProposalTA.lot)
+(ProposalTA.lot)
 \tf@lot=\write8
 \openout8 = `ProposalTA.lot'.
 
-) (9 Daftar Persamaan.tex [13] [14
+) (9 Daftar Persamaan.tex [7
 
 ] (ProposalTA.equ)
 \tf@equ=\write9
 \openout9 = `ProposalTA.equ'.
 
 )
-(10 Daftar Algoritma.tex [15
+(12 Daftar Singkatan dan Simbol.tex [8
 
-] [16
 
-] (ProposalTA.loa)
-\tf@loa=\write10
-\openout10 = `ProposalTA.loa'.
+] [9
 
-) (11 Daftar Listing.tex
-[17
-
-] [18
-
-] (ProposalTA.lol)
-\tf@lol=\write11
-\openout11 = `ProposalTA.lol'.
-
-) (12 Daftar Singkatan.tex [19
-
-] [20
-
-]
-Overfull \hbox (4.62999pt too wide) in alignment at lines 15--75
- [] [] [] 
- []
-
-12 Daftar Singkatan.tex:75: ignored error: Infinite glue shrinkage found in box
- being split [21]) (13 Daftar Simbol.tex [22]
-Overfull \hbox (24.79298pt too wide) in alignment at lines 15--105
- [] [] [] 
- []
-
-13 Daftar Simbol.tex:105: ignored error: Infinite glue shrinkage found in box b
-eing split [23
-
-]
-13 Daftar Simbol.tex:105: ignored error: Infinite glue shrinkage found in box b
-eing split [24]
-13 Daftar Simbol.tex:105: ignored error: Infinite glue shrinkage found in box b
-eing split [25]
-13 Daftar Simbol.tex:105: ignored error: Infinite glue shrinkage found in box b
-eing split [26]) [27] [28
+]) [10
 
 ] (Bab I - Pendahuluan.tex
 Bab I.
 [1
 
 
-] [2] [3]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+] [2]
+Overfull \hbox (1.6051pt too wide) in alignment at lines 116--121
+ [] [] [] [] [] 
+ []
 
- [4]
-Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [5]
-[6] [7]) (Bab II - Studi.tex [8]
+Overfull \hbox (1.6051pt too wide) in alignment at lines 121--127
+ [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (1.6051pt too wide) in alignment at lines 127--130
+ [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (1.6051pt too wide) in alignment at lines 130--141
+ [] [] [] [] [] 
+ []
+
+Bab I - Pendahuluan.tex:141: ignored error: Infinite glue shrinkage found in bo
+x being split [3]
+Overfull \hbox (0.79997pt too wide) in alignment at lines 216--221
+ [] [] [] 
+ []
+
+
+Overfull \hbox (0.79997pt too wide) in alignment at lines 221--227
+ [] [] [] 
+ []
+
+
+Overfull \hbox (0.79997pt too wide) in alignment at lines 227--230
+ [] [] [] 
+ []
+
+
+Overfull \hbox (0.79997pt too wide) in alignment at lines 230--245
+ [] [] [] 
+ []
+
+Bab I - Pendahuluan.tex:245: ignored error: Infinite glue shrinkage found in bo
+x being split [4]) (Bab II - Studi.tex [5]
 Bab II.
-[9
+[6
 
-
-]
-Underfull \vbox (badness 7722) has occurred while \output is active []
-
- [10]
-(tables/speklebel.tex
-Underfull \hbox (badness 10000) in paragraph at lines 32--32
-[]|\TU/TimesNewRoman(0)/m/it/12 Extended
+] (tables/speklebel.tex
+Underfull \hbox (badness 10000) in paragraph at lines 33--33
+[]|\TU/TimesNewRoman(0)/m/it/10 Extended Da-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 32--32
-[]|\TU/TimesNewRoman(0)/m/n/12 Parameter
+Underfull \hbox (badness 3168) in paragraph at lines 33--33
+[]\TU/TimesNewRoman(0)/m/n/10 Anatomi: T1w MPRAGE ($\OT1/cmr/m/n/10 1[][]$\TU/T
+imesNewRoman(0)/m/n/10 ) dan \TU/TimesNewRoman(0)/m/it/10 mesh \TU/TimesNewRoma
+n(0)/m/n/10 permukaan 3D (\TU/TimesNewRoman(0)/m/it/10 hand-
  []
 
+
+Underfull \hbox (badness 1168) in paragraph at lines 33--33
+[]|\TU/TimesNewRoman(0)/m/n/10 Parameter fM-
+ []
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+) [7] [8] [9] [10] [11] [12] [13] [14] (tables/downstreamtask.tex
+Underfull \hbox (badness 10000) in paragraph at lines 23--23
+\TU/TimesNewRoman(0)/m/n/10 ([]Pilehvar & Camacho-
+ []
+
+) [15] [16] [17] (tables/risetbanding.tex
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 )
-Underfull \vbox (badness 4779) has occurred while \output is active []
-
- [11]
-Underfull \vbox (badness 4341) has occurred while \output is active []
-
- [12]
-File: images/attention.png Graphic file (type bmp)
-<images/attention.png>
-
-[13] [14] [15] [16] [17] [18] [19] [20] [21] (tables/downstreamtask.tex
-Underfull \hbox (badness 1609) in paragraph at lines 22--22
-\TU/TimesNewRoman(0)/m/n/12 ([]Pilehvar & Camacho-
+Overfull \hbox (1.59995pt too wide) in alignment at lines 416--421
+ [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 22--22
-\TU/TimesNewRoman(0)/m/n/12 ([]Jurafsky & Martin,
+Overfull \hbox (1.59995pt too wide) in alignment at lines 421--427
+ [] [] [] [] [] 
  []
 
-) [22] [23] [24] (tables/risetbanding.tex
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+Overfull \hbox (1.59995pt too wide) in alignment at lines 427--430
+ [] [] [] [] [] 
+ []
 
-)) (Bab III - Analisis-Masalah.tex [25] [26]
+
+Overfull \hbox (1.59995pt too wide) in alignment at lines 430--441
+ [] [] [] [] [] 
+ []
+
+[18]
+Bab II - Studi.tex:441: ignored error: Infinite glue shrinkage found in box bei
+ng split [19]) (Bab III - Analisis-Masalah.tex [20]
 Bab III.
-[27
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[21
 
 
-] [28]
-Overfull \hbox (7.89813pt too wide) in paragraph at lines 126--127
-\TU/TimesNewRoman(0)/m/n/12 mantik berasal dari informasi otak, bukan dari \TU/
-TimesNewRoman(0)/m/it/12 fine-tuning \TU/TimesNewRoman(0)/m/n/12 bahasa semata 
-(RM2). 
- []
-
-
-Overfull \hbox (6.52461pt too wide) in paragraph at lines 127--128
-[]\TU/TimesNewRoman(0)/m/n/12 Pengguna membutuhkan gambaran keseimbangan antara
- keselarasan otak, skor
- []
-
-(tables/kf.tex
+] [22] (tables/kf.tex
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 )
-Underfull \hbox (badness 10000) in paragraph at lines 161--161
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Keadilan perban-
+Underfull \hbox (badness 1742) in paragraph at lines 170--170
+[]|\TU/TimesNewRoman(0)/m/n/10 Komponen opsional (KF-12, model tambahan,
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 161--161
+Underfull \hbox (badness 10000) in alignment at lines 170--170
 [][][] 
  []
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [29]
-Underfull \vbox (badness 7685) has occurred while \output is active []
-
- [30]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [31]
+[23] [24]
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [32]
-Overfull \hbox (0.58498pt too wide) in paragraph at lines 255--255
-[]|\TU/TimesNewRoman(0)/b/n/10.95 QLoRA| 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 282--282
-[]|\TU/TimesNewRoman(0)/b/n/10.95 NT-
- []
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-[33]
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-) (Bab IV - Desain-Konsep-Solusi.tex [34] [35] [36
-
-]
+[25] [26]) (Bab IV - Desain-Konsep-Solusi.tex [27]
 Bab IV.
-LaTeX Font Info:    Calculating math sizes for size <6.5> on input line 122.
-
-LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available
-(Font)              size <6> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <4.54997> not available
-(Font)              size <5> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <3.25> not available
-(Font)              size <5> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <4.54997> not available
-(Font)              size <5> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <3.25> not available
-(Font)              size <5> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <4.54997> not available
-(Font)              size <5> substituted on input line 122.
-
-
-LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <3.25> not available
-(Font)              size <5> substituted on input line 122.
-
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 
-Overfull \hbox (15.98369pt too wide) in paragraph at lines 125--126
-[]\TU/TimesNewRoman(0)/m/n/12 Secara fungsional, interaksi antarsubsistem berge
-rak dari penyiapan pasangan stimulus–
+Underfull \hbox (badness 1360) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 si atensi lapisan $\OML/cmm/m/it/10 ` \OMS/cmsy/m/n
+/10 ^^T \OML/cmm/m/it/10 `[]$ \TU/TimesNewRoman(0)/m/n/10 be-
  []
 
 
-Underfull \hbox (badness 8094) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 1. Data sti-
+Underfull \hbox (badness 5064) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 objektif gabungan (Persamaan
  []
 
 
-Underfull \hbox (badness 1496) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 gian data beragam an-
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+[]|\TU/TimesNewRoman(0)/m/n/10 RM1,
  []
 
 
-Underfull \hbox (badness 3058) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Ekstraksi \TU/TimesNewRoman(0)/m/it/10.95 hid
-den state
+Underfull \hbox (badness 5077) in paragraph at lines 140--140
+[]|\TU/TimesNewRoman(0)/m/n/10 Pemisahan evaluasi pemaham-
  []
 
 
-Underfull \hbox (badness 1527) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 kata sebelum \TU/TimesNewRoman(0)/m/it/10.95 dow
-nsampling
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 an semantik (STS-B, WiC,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/it/10.95 Full fine-tuning \TU/TimesNewRoman(0)/m/n/10
-.95 pada
+Underfull \hbox (badness 2213) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 HellaSwag) dari fungsionalitas
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 pada lapisan tengah
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 umum (MMLU, \TU/TimesNewRoman(0)/m/it/10 Perplexity
+\TU/TimesNewRoman(0)/m/n/10 );
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 dengan satu objektif
+Underfull \hbox (badness 2717) in paragraph at lines 140--140
+[]|\TU/TimesNewRoman(0)/m/n/10 Sebagian studi memakai
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 RM1,
+Underfull \hbox (badness 1609) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 kontrol bahasa saja atau
  []
 
 
-Underfull \hbox (badness 2469) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 misahan tugas bervali-
+Underfull \hbox (badness 1137) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 an (bahasa saja $\OML/cmm/m/it/10 ^^L \OT1/cmr/m/n/
+10 = 0$\TU/TimesNewRoman(0)/m/n/10 , fM-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Pemisahan evaluasi pema-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 haman semantik (STS-B,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 sionalitas umum (MMLU,
- []
-
-
-Underfull \hbox (badness 4181) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/it/10.95 Perplexity\TU/TimesNewRoman(0)/m/n/10.95 ); pel
-aporan skor
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 RM2,
- []
-
-
-Underfull \hbox (badness 1325) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 acak \TU/TimesNewRoman(0)/m/it/10.95 TR-shuffled
- \TU/TimesNewRoman(0)/m/n/10.95 dan \TU/TimesNewRoman(0)/m/it/10.95 block-
- []
-
-
-Underfull \hbox (badness 1609) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/it/10.95 shuffled\TU/TimesNewRoman(0)/m/n/10.95 ) dengan
- teks, lang-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 RM2,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Belum tersedia pada
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-[]|\TU/TimesNewRoman(0)/m/n/10.95 RM3,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 148--148
-\TU/TimesNewRoman(0)/m/n/10.95 H3, H4,
+Underfull \hbox (badness 1874) in paragraph at lines 140--140
+\TU/TimesNewRoman(0)/m/n/10 RI asli $\OML/cmm/m/it/10 ^^L > \OT1/cmr/m/n/10 0$\
+TU/TimesNewRoman(0)/m/n/10 , serta fMRI
  []
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[37] [38]
+[28
+
+] [29]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 176.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ell' on input line 176.
+(hyperref)                removing `math shift' on input line 168.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 176.
+(hyperref)                removing `\ell' on input line 168.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 176.
-
-[39]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 185.
+(hyperref)                removing `superscript' on input line 168.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\beta' on input line 185.
+(hyperref)                removing `math shift' on input line 168.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 185.
+(hyperref)                removing `math shift' on input line 177.
 
-[40]
-Underfull \vbox (badness 3460) has occurred while \output is active []
 
- [41]
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Skor STS-B, WiC,
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\beta' on input line 177.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 177.
+
+[30] [31]
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\TU/TimesNewRoman(0)/m/n/10 Skor STS-B, WiC,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-\TU/TimesNewRoman(0)/m/n/10.95 RTE/MNLI (\TU/TimesNewRoman(0)/m/it/10.95 probin
-g
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+\TU/TimesNewRoman(0)/m/n/10 RTE/MNLI (\TU/TimesNewRoman(0)/m/it/10 probing \TU/
+TimesNewRoman(0)/m/n/10 5
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-\TU/TimesNewRoman(0)/m/n/10.95 5 \TU/TimesNewRoman(0)/m/it/10.95 seed\TU/TimesN
-ewRoman(0)/m/n/10.95 ), HellaSwag
+Underfull \hbox (badness 1939) in paragraph at lines 257--257
+[]|\TU/TimesNewRoman(0)/m/it/10 Brain score \TU/TimesNewRoman(0)/m/n/10 (Persam
+aan
  []
 
 
-Underfull \hbox (badness 1127) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/it/10.95 Brain score \TU/TimesNewRoman(0)/m/n/10.95 (
-Persama-
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\TU/TimesNewRoman(0)/m/n/10 Perubahan representasi
  []
 
 
-Underfull \hbox (badness 3260) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Kurva metrik lintas
+Underfull \hbox (badness 1383) in paragraph at lines 257--257
+\TU/TimesNewRoman(0)/m/n/10 cara signifikan daripada ke-
  []
 
 
-Underfull \hbox (badness 1237) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Ditemukan rentang $\OML/cmm/m/it/10.95 ^^L >
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\TU/TimesNewRoman(0)/m/n/10 Selisih \TU/TimesNewRoman(0)/m/it/10 brain score
+
  []
 
 
-Underfull \hbox (badness 1490) in paragraph at lines 265--265
-\OT1/cmr/m/n/10.95 0$ \TU/TimesNewRoman(0)/m/n/10.95 dengan kenaikan \TU/TimesN
-ewRoman(0)/m/it/10.95 brain
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+\OT1/cmr/m/n/10 ^^A\OML/cmm/m/it/10 s[]$ \TU/TimesNewRoman(0)/m/n/10 per ROI; s
+kor
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Selisih \TU/TimesNewRoman(0)/m/it/10.95 brain
- score
+Underfull \hbox (badness 7540) in paragraph at lines 257--257
+\TU/TimesNewRoman(0)/m/n/10 hierarki $\OML/cmm/m/it/10 H$ \TU/TimesNewRoman(0)/
+m/n/10 (Persamaan
  []
 
 
-Underfull \hbox (badness 2229) in paragraph at lines 265--265
-\OT1/cmr/m/n/10.95 ^^A\OML/cmm/m/it/10.95 s[]$ \TU/TimesNewRoman(0)/m/n/10.95 p
-er ROI; skor
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\TU/TimesNewRoman(0)/m/n/10 ROI tingkat tinggi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/n/10.95 ROI tingkat tinggi
+Underfull \hbox (badness 2245) in paragraph at lines 257--257
+\OML/cmm/m/it/10 f \OT1/cmr/m/n/10 = \OML/cmm/m/it/10 R[]\OT1/cmr/m/n/10 /\OML/
+cmm/m/it/10 R[]$
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-\TU/TimesNewRoman(0)/m/n/10.95 (STS, MTG/ITG,
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\TU/TimesNewRoman(0)/m/n/10 Nilai $\OML/cmm/m/it/10 f$ \TU/TimesNewRoman(0)/
+m/n/10 menurun setelah
  []
 
 
-Underfull \hbox (badness 2197) in paragraph at lines 265--265
-[]|$\OT1/cmr/m/n/10.95 ^^A\OML/cmm/m/it/10.95 s[]$ \TU/TimesNewRoman(0)/m/n/10.
-95 pada ROI tingkat
+Underfull \hbox (badness 1810) in paragraph at lines 257--257
+\TU/TimesNewRoman(0)/m/it/10 brain-tuning \TU/TimesNewRoman(0)/m/n/10 fMRI asli
+ dan
  []
 
 
-Underfull \hbox (badness 2856) in paragraph at lines 265--265
-\TU/TimesNewRoman(0)/m/n/10.95 tinggi lebih besar secara
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+\TU/TimesNewRoman(0)/m/n/10 penurunannya lebih besar
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Porsi varian-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
-\TU/TimesNewRoman(0)/m/n/10.95 si fitur rendah
- []
-
-
-Underfull \hbox (badness 2951) in paragraph at lines 265--265
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Nilai $\OML/cmm/m/it/10.95 f$ \TU/TimesNewRom
-an(0)/m/n/10.95 menurun setelah
- []
-
-
-Underfull \hbox (badness 1248) in paragraph at lines 265--265
-\TU/TimesNewRoman(0)/m/n/10.95 penurunannya lebih besar
- []
-
-
-Underfull \hbox (badness 1127) in paragraph at lines 265--265
-\TU/TimesNewRoman(0)/m/n/10.95 dibandingkan kondisi fM-
+Underfull \hbox (badness 2772) in paragraph at lines 257--257
+\TU/TimesNewRoman(0)/m/n/10 dibandingkan kondisi fMRI
  []
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-) (Bab V - Rencana-Selanjutnya.tex [42] [43] [44]
+) (Bab V - Rencana-Selanjutnya.tex [32] [33] [34]
 Bab V.
-
-LaTeX Warning: Reference `chap:desain-solusi' on page 45 undefined on input lin
-e 13.
-
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
+[35
 
-Overfull \hbox (2.33238pt too wide) in paragraph at lines 27--28
-[]\TU/TimesNewRoman(0)/b/n/12 Tumpukan perangkat lunak (\TU/TimesNewRoman(0)/b/
-it/12 software stack\TU/TimesNewRoman(0)/b/n/12 ). \TU/TimesNewRoman(0)/m/n/12 
-Implementasi dibangun meng-
- []
-
-[45
-
-]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [46]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [47]
-Overfull \hbox (1.27617pt too wide) in paragraph at lines 110--110
- []|\TU/TimesNewRoman(0)/m/n/10.95 10| 
+] [36] [37]
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Alokasi \TU/TimesNewRoman(0)/m/it/10 Compute
  []
 
 
-Overfull \hbox (0.86983pt too wide) in paragraph at lines 110--110
- []|\TU/TimesNewRoman(0)/m/n/10.95 11| 
+Underfull \hbox (badness 2726) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/it/10 Units \TU/TimesNewRoman(0)/m/n/10 bulanan atau
  []
 
 
-Overfull \hbox (1.27617pt too wide) in paragraph at lines 110--110
- []|\TU/TimesNewRoman(0)/m/n/10.95 12| 
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 batas durasi sesi
  []
 
 
-Overfull \hbox (1.27617pt too wide) in paragraph at lines 110--110
- []|\TU/TimesNewRoman(0)/m/n/10.95 13| 
+Underfull \hbox (badness 6978) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 Google Colab Pro
  []
 
 
-Overfull \hbox (1.27617pt too wide) in paragraph at lines 110--110
- []|\TU/TimesNewRoman(0)/m/n/10.95 14| 
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Banyaknya kombinasi
  []
 
 
-Overfull \hbox (1.27617pt too wide) in paragraph at lines 110--110
- []|\TU/TimesNewRoman(0)/m/n/10.95 15| 
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 24 jam per sesi atau
  []
 
 
-Overfull \hbox (1.27617pt too wide) in paragraph at lines 110--110
- []|\TU/TimesNewRoman(0)/m/n/10.95 16| 
+Underfull \hbox (badness 2635) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 menguras 100 \TU/TimesNewRoman(0)/m/it/10 Compute
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 110--110
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Uji pendahuluan (\TU/TimesNewRoman(0)/m/it/10
-.95 pilot run\TU/TimesNewRoman(0)/m/n/10.95 )
+Underfull \hbox (badness 1314) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/it/10 epoch \TU/TimesNewRoman(0)/m/n/10 ke Google Drive 
+agar
  []
 
 
-Underfull \hbox (badness 2150) in paragraph at lines 110--110
-\TU/TimesNewRoman(0)/m/n/10.95 Qwen3-4B dan sapuan bobot $\OML/cmm/m/it/10.95 ^
-^L$
+Underfull \hbox (badness 3229) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Memori GPU (16–
  []
 
 
-Underfull \hbox (badness 2359) in paragraph at lines 110--110
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Pelatihan utama (Cosine & NT-
+Underfull \hbox (badness 1342) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 24 GB) tidak men-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 110--110
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Eksperimen opsional (KNF-08)
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 QLoRA 4-bit
  []
 
 
-Underfull \hbox (badness 5711) in paragraph at lines 110--110
-\TU/TimesNewRoman(0)/m/n/10.95 serta penyusunan laporan akhir
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 (\TU/lmtt/m/n/10 bitsandbytes\TU/TimesNewRoman(0)/m
+/n/10 ), presisi
+ []
+
+
+Underfull \hbox (badness 5970) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 lebih kecil dengan \TU/TimesNewRoman(0)/m/it/10 gra
+dient
+ []
+
+
+Underfull \hbox (badness 6510) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/it/10 accumulation\TU/TimesNewRoman(0)/m/n/10 , konteks 
+lebih
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Koordinat spasial
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 an \TU/TimesNewRoman(0)/m/it/10 noise ceiling
+ []
+
+
+Underfull \hbox (badness 2671) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Urutan hierarki ROI \TU/TimesNewRoman(0)/m/it/10
+ a prio-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Skor tugas hilir
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 semantik tidak
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 meningkat secara
+ []
+
+
+Underfull \hbox (badness 4846) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Sinyal BOLD beresolu-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Waktu pengerjaan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+\TU/TimesNewRoman(0)/m/n/10 mendekati batas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Keterlambatan kalibrasi
+ []
+
+
+Underfull \hbox (badness 4391) in paragraph at lines 166--166
+[]|\TU/TimesNewRoman(0)/m/n/10 Komponen opsional direduk-
  []
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
+) [38] [39] [40
 
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Kuota mingguan
- []
 
+] [41] [42] (Lampiran-A.tex) [43]
 
-Underfull \hbox (badness 4229) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 atau batas durasi
- []
-
-
-Underfull \hbox (badness 4328) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Banyaknya kombinasi
- []
-
-
-Underfull \hbox (badness 3396) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 tif, dan \TU/TimesNewRoman(0)/m/it/10.95 seed \T
-U/TimesNewRoman(0)/m/n/10.95 melebi-
- []
-
-
-Underfull \hbox (badness 1946) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 si, serta memprioritaskan
- []
-
-
-Underfull \hbox (badness 3815) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 penyelesaian penuh pada
- []
-
-
-Underfull \hbox (badness 3439) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Memori GPU 16
- []
-
-
-Underfull \hbox (badness 3460) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 GB tidak mencu-
- []
-
-
-Underfull \hbox (badness 1642) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 kupi (\TU/TimesNewRoman(0)/m/it/10.95 Out of Me-
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Ukuran aktivasi dan
- []
-
-
-Underfull \hbox (badness 3058) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 (Llama-3/3.1-8B) atau
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 perhitungan matriks
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 NT-Xent melampaui
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Mengaktifkan kuan-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 tisasi 4-bit QLoRA
- []
-
-
-Underfull \hbox (badness 7273) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/it/10.95 micro-batch \TU/TimesNewRoman(0)/m/n/10.95 deng
-an \TU/TimesNewRoman(0)/m/it/10.95 gra-
- []
-
-
-Underfull \hbox (badness 1946) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/it/10.95 dient accumulation\TU/TimesNewRoman(0)/m/n/10.9
-5 , serta
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 memendekkan panjang
- []
-
-
-Underfull \hbox (badness 6741) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Koordinat spasial
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 ROI atau data
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Perbedaan format
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 pada berkas turunan
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Menggunakan urutan
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 hierarki ROI \TU/TimesNewRoman(0)/m/it/10.95 a p
-riori
- []
-
-
-Underfull \hbox (badness 4647) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 berdasarkan literatur (au-
- []
-
-
-Underfull \hbox (badness 1681) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 ditori primer $\OMS/cmsy/m/n/10.95 !$ \TU/TimesN
-ewRoman(0)/m/n/10.95 STS $\OMS/cmsy/m/n/10.95 !$
- []
-
-
-Underfull \hbox (badness 4621) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 serta menggunakan kore-
- []
-
-
-Underfull \hbox (badness 8094) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 lasi Pearson mentah $\OML/cmm/m/it/10.95 ^^Z[]$
- []
-
-
-Underfull \hbox (badness 4217) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 mantik tidak me-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Sinyal BOLD fMRI
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 beresolusi temporal
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 rendah ($\OT1/cmr/m/n/10.95 2[]0[]$\TU/TimesNewR
-oman(0)/m/n/10.95 ) mem-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 beri sinyal supervisi
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 berukuran miliaran
- []
-
-
-Underfull \hbox (badness 1803) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 (pergeseran lapisan CKA,
- []
-
-
-Underfull \hbox (badness 4266) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 runan porsi fitur tingkat
- []
-
-
-Underfull \hbox (badness 1577) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Waktu pengerjaan
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 mendekati batas
- []
-
-
-Underfull \hbox (badness 5787) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 antrean komputasi di
- []
-
-
-Underfull \hbox (badness 2662) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 akhir periode eksperi-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-[]|\TU/TimesNewRoman(0)/m/n/10.95 Memangkas seluruh
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 komponen opsional se-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 suai KNF-08, meliputi
- []
-
-
-Underfull \hbox (badness 1776) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 ablasi per \TU/TimesNewRoman(0)/m/it/10.95 atten
-tion head
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 (KF-12), model tambah-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 an (Mistral-7B), ablasi
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
-\TU/TimesNewRoman(0)/m/n/10.95 objektif sekunder MSE,
- []
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-) [48] [49] [50] [51
-
-
-] [52] [53] (Lampiran-A.tex) [54]
-
-Package caption Warning: Unused \captionsetup[lstlisting] on input line 245.
+Package caption Warning: Unused \captionsetup[lstlisting] on input line 246.
 See the caption package documentation for explanation.
 
 
-Package caption Warning: Unused \captionsetup[algorithm] on input line 256.
+Package caption Warning: Unused \captionsetup[algorithm] on input line 257.
 See the caption package documentation for explanation.
 
 (ProposalTA.aux)
@@ -2654,25 +2375,26 @@ L3 programming layer <2025-12-24>
  ***********
 
 
-LaTeX Font Warning: Size substitutions with differences
-(Font)              up to 1.75pt have occurred.
-
-
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `ProposalTA.out' has not changed.
-(rerunfilecheck)             Checksum: 95D3A78D23B74A42378A56E8B2DFE887;17062.
+(rerunfilecheck)             Checksum: 911C25B54122D1FA5E3B0DE56D800368;16838.
+
+Package biblatex Warning: Please (re)run Biber on the file:
+(biblatex)                ProposalTA
+(biblatex)                and rerun LaTeX afterwards.
+
 Package logreq Info: Writing requests to 'ProposalTA.run.xml'.
 \openout1 = `ProposalTA.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 44648 strings out of 402987
- 894431 string characters out of 5448731
- 2088241 words of memory out of 5000000
- 72684 multiletter control sequences out of 15000+600000
- 638269 words of font info for 127 fonts, out of 8000000 for 9000
+ 44817 strings out of 402987
+ 895715 string characters out of 5448731
+ 2105908 words of memory out of 5000000
+ 72870 multiletter control sequences out of 15000+600000
+ 636309 words of font info for 115 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 90i,17n,141p,1569b,8096s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,17n,141p,1555b,8093s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on ProposalTA.pdf (82 pages).
+Output written on ProposalTA.pdf (54 pages).

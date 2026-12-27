@@ -1,92 +1,102 @@
-\cleardoublepage % memastikan bab baru dimulai di halaman ganjil (kanan)
+% memastikan bab baru dimulai di halaman ganjil (kanan)
 \chapter{PENDAHULUAN}
 \label{chap:pendahuluan}
 % --- Latar Belakang ---
-\section{Latar Belakang}
+\section{I love u Maya}
 \label{chap:pd_latbel}
-Model bahasa besar atau \textit{Large Language Model} (LLM) yang awalnya diaplikasikan sebagai alat untuk memahami mekanisme otak manusia, kini mulai diaplikasikan ke arah sebaliknya, yaitu pemanfaatan sinyal otak manusia untuk memperbaiki model bahasa besar. Sinyal tersebut merupakan salah satu bagian penting dari objek penelitian \textit{neuroscience}, yaitu disiplin ilmu dengan fokus pada kajian sistem saraf otak, termasuk yang mengkaji mekanisme otak manusia dalam memproses bahasa. Pemahaman akan mekanisme tersebut berpotensi besar untuk diterapkan pada pengembangan model bahasa besar dengan representasi internal yang lebih selaras dengan cara kerja otak dalam memproses bahasa. Penerapan ini diharapkan dapat meningkatkan kapabilitas model dalam memahami konteks bahasa secara semantik.
+Model bahasa besar (\label{ab:LLM}LLM) awalnya diaplikasikan untuk memahami mekanisme otak manusia. Kini pengaplikasian ke arah sebaliknya mulai dikaji dengan menggunakan sinyal otak manusia untuk memperbaiki LLM. Perbaikan tersebut menyasar pada pemahaman semantik model. Apabila representasi internal model diselaraskan dengan cara otak memproses bahasa, model mungkin menangkap makna lebih baik.
 
-Pengaplikasian LLM ke arah tersebut memanfaatkan data sinyal otak manusia seperti \textit{functional magnetic resonance imaging} atau fMRI. Secara khusus, \textcite{lebel2023natural} merilis data fMRI berskala besar berisi rekaman lengkap aktivitas otak saat sejumlah 8 partisipan mendengarkan siniar (\textit{podcast}). Ketersediaan data ini mendukung penelitian mendalam sebagaimana telah dijabarkan sebelumnya, terlebih data turunannya (untuk keperluan komputasi) sudah menerapkan prosedur \textit{data preprocessing}. Selain itu, data \textit{electrocorticography} (ECoG) dan \textit{magnetoencephalography} (MEG) juga digunakan pada penelitian serupa yang berfokus pada pemanfaatan sinyal otak manusia untuk meningkatkan pemahaman semantik model bahasa besar. 
+% Pemahaman akan mekanisme tersebut berpotensi besar untuk diterapkan pada pengembangan model bahasa besar dengan representasi internal yang lebih selaras dengan cara kerja otak dalam memproses bahasa. Penerapan ini diharapkan dapat meningkatkan kapabilitas model dalam memahami konteks bahasa secara semantik.
 
-Ketersediaan data sinyal otak mendorong eksplorasi \textit{brain-tuning} yang diaplikasikan pada tiga segmentasi. Pertama, pembuktian akan adanya keselarasan representasi internal antara jaringan otak manusia dengan LLM \autocite{goldstein2022shared, schrimpf2021neural, mischler2024contextual, yu2024predicting}. Kedua, perbaikan model berbasis bukti peningkatan pemahaman semantik atau kecerdasan LLM \autocite{schwartz2019inducing, moussa2026generalizability, moussa2025improving, negi2025brain, xiao2026beyond}. Ketiga, implementasi nyata sinyal otak untuk merekonstruksi teks \autocite{Tang2023858}.
+% Pengaplikasian LLM ke arah tersebut memanfaatkan data sinyal otak manusia seperti \textit{functional magnetic resonance imaging} atau fMRI. Secara khusus, \textcite{lebel2023natural} merilis data fMRI berskala besar berisi rekaman lengkap aktivitas otak saat sejumlah 10 partisipan mendengarkan siniar (\textit{podcast}). Ketersediaan data ini mendukung penelitian mendalam sebagaimana telah dijabarkan sebelumnya, terlebih data turunannya (untuk keperluan komputasi) sudah menerapkan prosedur \textit{data preprocessing}. Selain itu, data \textit{electrocorticography} (ECoG) dan \textit{magnetoencephalography} (MEG) juga digunakan pada penelitian serupa yang berfokus pada pemanfaatan sinyal otak manusia untuk meningkatkan pemahaman semantik model bahasa besar. 
+
+Riset yang ditinjau cukup kuat di 3 segmen: (1) pembuktian selarasnya representasi internal jaringan otak dan LLM \autocite{goldstein2022shared, schrimpf2021neural, mischler2024contextual, yu2024predicting}, (2) perbaikan LLM berbasis kenaikan pemahaman semantik \autocite{schwartz2019inducing, moussa2026generalizability, moussa2025improving, negi2025brain, xiao2026beyond}, (3) aplikasi sinyal untuk rekonstruksi teks \autocite{Tang2023858}. Tersedianya \label{ab:fMRI}fMRI naturalistik \autocite{lebel2023natural} juga mendukung riset ini.
 
 % Beda proses implementasi -> Research gap -> Usulan gua
 
-Fokus utama riset ini terletak pada pengaplikasian \textit{brain-tuning} pada segmen kedua, yaitu perbaikan LLM yang terukur berdasarkan peningkatan pemahaman semantik. Serangkaian tinjauan literatur pada segmen tersebut menggugah temuan akan adanya celah riset yang potensial. Dari segi pemanfaatan model, jenis model yang digunakan bervariasi pada tiga kelompok: model ucapan atau \textit{speech-LLM} \autocite{moussa2026generalizability, moussa2025improving} model teks dengan parameter kecil (<1 miliar) \autocite{schwartz2019inducing, negi2025brain}, serta model teks dengan parameter besar (1.5--72 miliar) untuk penalaran deduktif \autocite{xiao2026beyond}. Dari segi evaluasi, umumnya evaluasi berhenti pada skor akhir seperti kinerja tugas hilir atau korelasi \textit{encoding}. Dari segi galat riset, efek samping paparan fitur rendah seperti panjang dan frekuensi kata berpotensi menimbulkan bias dalam meningkatkan pemahaman semantik. Dari segi fungsionalitas model, \textcite{xiao2026beyond} mencatat bahwa kenaikan skor kecerdasan model tidak selalu sejalan dengan manfaat fungsionalitasnya. 
+Riset ini bertumpu pada segmen kedua yang terdefinisi sebagai penerapan \textit{brain-tuning} model. Riset oleh \textcite{schwartz2019inducing} memakai model teks kecil. \textcite{negi2025brain} memakai model teks kecil multibahasa. \textcite{xiao2026beyond} memakai model besar (1.5--72B) dan mencatat
+bahwa kenaikan skor tidak selalu sejalan dengan fungsionalitas model. \textcite{moussa2025improving} memakai model ucapan dan melaporkan pemahaman semantik membaik dengan berkurangnya pengaruh fitur tingkat rendah.
 
-Berdasarkan tinjauan tersebut, pengaplikasian \textit{brain-tuning} pada riset ini dapat dikembangkan melalui beberapa pendekatan. (1) Memanfaatkan LLM teks berarsitektur \textit{decoder} dengan parameter realistis (1--8 miliar) yang diseimbangkan melalui mekanisme PEFT (\textit{Parameter-Efficient Fine-Tuning}) seperti LoRA (\textit{Low-Rank Adaptation}) menggunakan data fMRI naturalistik milik \textcite{lebel2023natural}. (2) Melakukan evaluasi melalui tugas pemahaman semantik hilir dengan variasi model pembanding berupa model yang di-\textit{fine-tuning} bahasa saja dan model yang dilakukan pengacakan (\textit{randomized}) sinyal otak. (3) Mengalisis secara kuantitatif representasi internal model (per lapisan) melalui tiga hal: perubahan per lapisan model dan per area otak (skor hierarki dan CKA), kontribusi fitur teks tingkat rendah (dekomposisi variansi), dan keseimbangan antara keselarasan otak, skor semantik, serta fungsionalitas model dengan memvariasikan bobot \textit{loss} sinyal otak. (4) Analisis pada tiap tingkat \textit{attention head} (misalnya penonaktifan LoRA per lapisan atau \textit{head}) yang dilakukan secara opsional apabila waktu riset memungkinkan. Pengembangan ini memberi manfaat ilmiah berupa pemetaan representasi internal LLM, serta validasi peran sinyal otak dalam memberi informasi yang tidak dapat diperoleh hanya dari teks saja. % ini nanti dikaji lagi brads..
+Terdapat dua celah riset yang ditemukan. Pertama, sejauh literatur tertinjau, riset berhenti pada skor akhir penentu kenaikan pemahaman semantik dari tugas hilir. Lapisan LLM dan area otak yang terdampak belum dianalisis secara kuantitatif. Kedua, kenaikan keselarasan bisa berasal dari fitur sederhana seperti panjang/frekuensi kata, bukan makna \autocite{kauf2024lexical}. Hal ini baru diuji pada hanya model ucapan.
 
-Dari penjabaran tersebut, celah yang dituju riset ini adalah analisis internal model. Sejauh literatur yang ditinjau, belum ditemukan riset yang menganalisis secara kuantitatif bagaimana representasi per lapisan LLM teks berubah setelah \textit{brain-tuning} dengan fMRI naturalistik. Penelitian ini mengisi celah tersebut pada LLM teks berarsitektur \textit{decoder}. Selain mengukur peningkatan pemahaman semantik, riset ini menjelaskan jenis dan alasan dari setiap perubahan yang terjadi. Rumusan masalah yang diturunkan dari celah riset tersebut dijabarkan secara merinci pada Subbab \ref{chap:pd_rm}.
+Berdasarkan celah tersebut, \textit{brain-tuning} pada tugas akhir ini dikembangkan menggunakan LLM teks \textit{decoder} berparameter 1--8B dengan \label{ab:PEFT}PEFT (\textit{Parameter-Efficient Fine-Tuning}) \label{ab:LoRA}LoRA (\textit{Low-Rank Adaptation}) memakai data \textcite{lebel2023natural}. Jenis dan ukuran model tersebut dipilih menurut sumber daya komputasi yang tersedia dan bukan merupakan klaim kebaruan. Kontribusi terletak pada analisis, yaitu: (1) analisis kuantitatif representasi internal model setelah \textit{brain-tuning}, meliputi perubahan per lapisan model dan per area otak serta kontribusi fitur teks tingkat rendah, dengan kontrol \textit{fine-tuning} bahasa saja dan fMRI acak; (2) evaluasi pemahaman semantik hilir terhadap kedua kontrol tersebut, beserta pemetaan keseimbangan antara keselarasan otak, skor semantik, dan fungsionalitas model terhadap bobot \textit{loss} otak; (3) analisis tiap tingkat \textit{attention head} (misalnya nonaktivasi LoRA per lapisan atau \textit{head}) secara opsional apabila waktu riset memungkinkan. % ini nanti dikaji lagi brads..
 
 % --- Rumusan Masalah ---
 \section{Rumusan Masalah}
 \label{chap:pd_rm}
-Dalam pelaksanaannya untuk memperoleh hasil baik dalam bentuk pemerolehan model dengan peningkatan pemahaman semantik ataupun manfaat ilmiah dari informasi luaran riset, penting untuk memastikan beberapa hal fundamental. Hal-hal tersebut mencakup mekanisme perancangan riset \textit{brain-tuning} yang memanfaatkan beberapa sumber daya komputasional (model, data, dan pengaplikasian PEFT), validasi peningkatan pemahaman semantik model pada tugas hilir serta kontrol keseimbangan fungsionalitas model, dan pemahaman akan perubahan representasi internal yang berubah dengan mempertimbangkan efek samping fitur teks tingkat rendah. Cakupan tersebut dirumuskan secara komprehensif pada rumusan masalah berikut:
+Untuk memperoleh model dengan peningkatan pemahaman semantik atau manfaat ilmiah dari hasil riset, penting memastikan beberapa rumusan masalah berikut:
 
-\begin{enumerate}[label=RM\arabic*.]
-    \item Bagaimana merancang dan mengimplementasikan \textit{brain-tuning} berbasis pengaplikasian PEFT (LoRA) pada LLM teks berarsitektur \textit{decoder} (1--8 miliar parameter) dengan objektif \textit{brain-alignment} dari data fMRI naturalistik?
-    \item Apakah \textit{brain-tuning} meningkatkan pemahaman semantik hilir dibandingkan \textit{fine-tuning} bahasa saja dan pengacakan sinyal otak, dan bagaimana keseimbangannya dengan keselarasan otak serta fungsionalitas model ketika bobot \textit{loss} dari sinyal otak manusia divariasikan nilainya?
-    \item Bagaimana representasi internal LLM berubah per lapisan model dan per area otak akibat \textit{brain-tuning}, dan seberapa besar kenaikan keselarasan yang berasal dari fitur teks tingkat rendah dibandingkan informasi semantik?
+\begin{enumerate}
+\item \textbf{RM1.} Bagaimana merancang \textit{brain-tuning} berbasis pengaplikasian LoRA pada LLM teks \textit{decoder} berparameter 1--8B dengan objektif \textit{brain-alignment} dari data fMRI naturalistik?
+\item \textbf{RM2.} Apakah \textit{brain-tuning} meningkatkan pemahaman semantik hilir dibandingkan \textit{fine-tuning} bahasa saja dan pengacakan sinyal otak, dan bagaimana keseimbangannya dengan keselarasan otak serta fungsionalitas model ketika bobot \textit{loss} dari sinyal otak manusia divariasikan nilainya?
+\item \textbf{RM3.} Bagaimana representasi internal LLM berubah per lapisan model dan per area otak akibat \textit{brain-tuning}, dan seberapa besar kenaikan keselarasan yang berasal dari fitur teks tingkat rendah?
 \end{enumerate}
 
-Setiap rumusan masalah akan dipetakan pada beberapa hipotesis di Subbab \ref{chap:pd_hipo}. Secara khusus, RM1 tidak akan dipetakan pada hipotesis karena bersifat perancangan.
+% Setiap rumusan masalah akan dipetakan pada beberapa hipotesis di Subbab \ref{chap:pd_hipo}. Secara khusus, RM1 tidak akan dipetakan pada hipotesis karena bersifat perancangan.
 
 % --- Tujuan ---
 \section{Tujuan}
-Berdasarkan ketiga rumusan masalah yang telah dijabarkan, riset ini mengharapkan ketercapaian luaran yang dapat diukur. Ketercapaian tersebut disusun menjadi beberapa tujuan tugas akhir yang dipetakan dari tiap poin rumusan masalah berikut:
+Berikut disusun beberapa tujuan yang dipetakan dari tiap rumusan masalah:
 \begin{enumerate}
-    \item Mengimplementasikan \textit{brain-tuning} berbasis LoRA pada LLM teks \textit{decoder} (1--8 miliar parameter) dengan objektif \textit{brain-alignment} dari fMRI naturalistik, termasuk menentukan lapisan target, objektif, dan bobot \textit{loss} dasar.
-    \item Mengevaluasi pengaruh \textit{brain-tuning} terhadap pemahaman semantik hilir dibandingkan \textit{fine-tuning} bahasa saja dan pengacakan sinyal otak, serta membuat pemetaan keseimbangan (\textit{balance-mapping}) antara keselarasan otak, skor semantik, dan fungsionalitas model terhadap bobot \textit{loss}.
-    \item Menganalisis secara kuantitatif akan perubahan representasi internal per lapisan model dan per area otak, serta mengukur kontribusi fitur teks tingkat rendah terhadap peningkatan keselarasan.
+\item Mengimplementasi \textit{brain-tuning} berbasis LoRA pada LLM teks \textit{decoder} 1--8B dengan objektif \textit{brain-alignment} dari fMRI naturalistik, termasuk menentukan lapisan target, objektif, dan bobot \textit{loss} dasar.
+\item Mengevaluasi pengaruh \textit{brain-tuning} terhadap pemahaman semantik hilir dibandingkan \textit{fine-tuning} bahasa saja dan pengacakan sinyal otak, serta membuat pemetaan keseimbangan (\textit{balance-mapping}) antara keselarasan otak, skor semantik, dan fungsionalitas model terhadap bobot \textit{loss}.
+\item Menganalisis secara kuantitatif akan perubahan representasi internal per lapisan model dan per area otak, serta mengukur kontribusi fitur teks tingkat rendah terhadap peningkatan keselarasan.
 \end{enumerate}
 
 % --- Batasan Masalah ---
 \section{Ruang Lingkup, Asumsi, dan Batasan Masalah}
-Keberjalanan tugas akhir ini akan tetap mempertahankan rasionalitas dan terlaksana secara realistis. Dalam upaya mempertahankan hal tersebut, berikut adalah rincian ruang lingkup, asumsi, serta batasan masalah dari seluruh pelaksanaan tugas akhir:
+Berikut tersaji rincian ruang lingkup, asumsi, serta batasan masalah tugas akhir ini:
 
-\subsection*{Ruang Lingkup}
 \begin{enumerate}
-    \item Perancangan \textit{brain-tuning} berfokus pada LLM teks \textit{decoder} berukuran 1--8 miliar parameter yaitu: Llama-3-8B LLama3.1-8B, Qwen3-4B, dan/atau Mistral-7B (bersifat opsional) menggunakan LoRA pada rentang 1--4 miliar parameter dan QLoRA (bersifat opsional) pada rentang 4--8 miliar parameter.
-    \item Data fMRI naturalistik yang digunakan untuk \textit{brain-tuning} bersumber dari dataset publik \textcite{lebel2023natural}, dengan dataset Narratives milik \textcite{nastase2021narratives} (bersifat opsional) yang memvalidasi generalisasi lintas dataset.
-    \item Evaluasi tugas hilir (\textit{downstream task}) pada pemahaman semantik dengan \textit{benchmark}: STS-B (kemiripan makna kalimat), WiC/SuperGLUE (makna kata dalam konteks), RTE atau MNLI (inferensi bahasa alami), dan HellaSwag (kelanjutan narasi). Pada fungsionalitas model dengan \textit{benchmark}: MMLU (pengetahuan dan juga penalaran) dan Perplexity (kemampuan bahasa dasar). 
+\item \textbf{Model.} Qwen3-4B (utama), Llama-3-8B atau Llama-3.1-8B (pembanding), dan Mistral-7B (opsional). Untuk model 1--4B diterapkan LoRA, sedangkan model 4--8B dengan \label{ab:QLoRA}QLoRA opsional.
+\item \textbf{Data.} \textcite{lebel2023natural} versi terbaru (4.0.0), 10 partisipan, jumlah cerita disamakan pada 27 cerita: 22 latih, 4 validasi, 1 uji, 5 kali rekaman. Jika ada yang tidak sama, maka dipilih irisannya dengan pembagian yang disesuaikan.
+\item \textbf{Masukan.} Transkrip teks saja; tanpa informasi akustik dan prosodi.
+\item \textbf{Evaluasi.} \label{ab:STSB}STS-B, \label{ab:WiC}WiC, \label{ab:RTE}RTE, HellaSwag untuk pemahaman semantik; \label{ab:MMLU}MMLU dan perplexity untuk fungsionalitas model.
+\item \textbf{Batasan.} Bahasa Inggris; 10 partisipan; perbandingan dengan kontrol menunjukkan selisih, bukan hubungan kausal; analisis sirkuit tidak dilakukan.
 \end{enumerate}
 
-\subsection*{Asumsi}
-\begin{enumerate}
-    \item Respon BOLD dapat dipetakan secara linear dari representasi internal model.
-    \item Tahap prapemrosesan pada dataset turunan yang tersedia valid dan konsisten.
-    \item Penundaan hemodinamik dimodelkan dengan penundaan tetap beberapa TR.
-    \item Penjajaran waktu untuk setiap kata pada transkrip dengan sinyal fMRI akurat.
-    \item \textit{Benchmark} yang dipilih mengukur pemahaman semantik dan \textit{probing} linear pada representasi beku mencerminkan informasi yang dapat dikodekan LLM.
-    \item Pengacakan TR (\textit{Repetition Time}) menghilangkan informasi spesifik otak tanpa mengubah statistik dasar sinyal otak manusia pada dataset original fMRI.
-    \item Transkrip berpenanda waktu cukup merepresentasikan stimulus untuk menjawab rumusan masalah, tanpa adanya tambahan dari informasi akustik dataset.
-    \item Luaran model terpilih cukup mewakili LLM pada rentang ukuran yang sama.
-\end{enumerate}
+% \subsection*{Ruang Lingkup}
+% \begin{enumerate}
+%     \item Perancangan \textit{brain-tuning} berfokus pada LLM teks \textit{decoder} berukuran 1--8 miliar parameter yaitu: Llama-3-8B LLama3.1-8B, Qwen3-4B, dan/atau Mistral-7B (bersifat opsional) menggunakan LoRA pada rentang 1--4 miliar parameter dan QLoRA (bersifat opsional) pada rentang 4--8 miliar parameter.
+%     \item Data fMRI naturalistik yang digunakan untuk \textit{brain-tuning} bersumber dari dataset publik \textcite{lebel2023natural}, dengan dataset Narratives milik \textcite{nastase2021narratives} (bersifat opsional) yang memvalidasi generalisasi lintas dataset.
+%     \item Evaluasi tugas hilir (\textit{downstream task}) pada pemahaman semantik dengan \textit{benchmark}: STS-B (kemiripan makna kalimat), WiC/SuperGLUE (makna kata dalam konteks), RTE atau MNLI (inferensi bahasa alami), dan HellaSwag (kelanjutan narasi). Pada fungsionalitas model dengan \textit{benchmark}: MMLU (pengetahuan dan juga penalaran) dan Perplexity (kemampuan bahasa dasar). 
+% \end{enumerate}
 
-\subsection*{Batasan Masalah}
-\begin{enumerate}
-    \item Jenis LLM terbatas pada teks \textit{decoder}. Riset tidak mencakup jenis LLM \textit{speech}, \textit{encoder}, atau multimodal, sehingga hasil tidak berlaku untuk semua LLM.
-    \item Data sinyal otak yang digunakan hanyalah fMRI, dan tidak menggunakan ECoG, MEG, EEG, atau data serupa lainnya. Data Narratives digunakan secara opsional (hanya jika waktu memungkinkan) pada evaluasi lintas dataset.
-    \item Bahasa yang digunakan baik pada data fMRI dan setiap \textit{benchmark} adalah bahasa Inggris (partisipan mendengar siniar \textit{Moth Radio Hours} pada perekaman fMRI), sehingga luaran yang dihasilkan tidak digeneralisasi pada bahasa lain.
-    \item Jumlah partisipan pada dataset fMRI terbatas hanya pada 8 orang partisipan, sehingga luaran yang dihasilkan tidak diklaim berlaku untuk populasi umum.
-    \item Masukan model hanya berupa transkrip teks, sehingga informasi akustik dan prosodi tidak disertakan dalam pemodelan. Selain itu, area auditori primer pada otak manusia juga tidak diharapkan sepenuhnya dijelaskan oleh model.
-    \item Analisis tingkat sirkuit (\textit{causal tracing}) tidak dilakukan karena ada di luar cakupan riset. Analisis per \textit{attention head} bersifat opsional jika memungkinkan.
-    \item Perbandingan dengan kontrol hanya menunjukkan selisih, tidak membuktikan adanya hubungan kausal sinyal otak manusia terhadap kemampuan bahasa.
-\end{enumerate}
+% \subsection*{Asumsi}
+% \begin{enumerate}
+%     \item Respon BOLD dapat dipetakan secara linear dari representasi internal model.
+%     \item Tahap prapemrosesan pada dataset turunan yang tersedia valid dan konsisten.
+%     \item Penundaan hemodinamik dimodelkan dengan penundaan tetap beberapa TR.
+%     \item Penjajaran waktu untuk setiap kata pada transkrip dengan sinyal fMRI akurat.
+%     \item \textit{Benchmark} yang dipilih mengukur pemahaman semantik dan \textit{probing} linear pada representasi beku mencerminkan informasi yang dapat dikodekan LLM.
+%     \item Pengacakan TR (\textit{Repetition Time}) menghilangkan informasi spesifik otak tanpa mengubah statistik dasar sinyal otak manusia pada dataset original fMRI.
+%     \item Transkrip berpenanda waktu cukup merepresentasikan stimulus untuk menjawab rumusan masalah, tanpa adanya tambahan dari informasi akustik dataset.
+%     \item Luaran model terpilih cukup mewakili LLM pada rentang ukuran yang sama.
+% \end{enumerate}
+
+% \subsection*{Batasan Masalah}
+% \begin{enumerate}
+%     \item Jenis LLM terbatas pada teks \textit{decoder}. Riset tidak mencakup jenis LLM \textit{speech}, \textit{encoder}, atau multimodal, sehingga hasil tidak berlaku untuk semua LLM.
+%     \item Data sinyal otak yang digunakan hanyalah fMRI, dan tidak menggunakan ECoG, MEG, EEG, atau data serupa lainnya. Data Narratives digunakan secara opsional (hanya jika waktu memungkinkan) pada evaluasi lintas dataset.
+%     \item Bahasa yang digunakan pada data fMRI dan setiap \textit{benchmark} adalah bahasa Inggris (partisipan mendengar beberapa siniar seperti \textit{The Moth} pada perekaman), sehingga luaran yang dihasilkan tidak digeneralisasi pada bahasa lain.
+%     \item Jumlah partisipan pada dataset fMRI terbatas hanya pada 8 orang partisipan, sehingga luaran yang dihasilkan tidak diklaim berlaku untuk populasi umum.
+%     \item Masukan model hanya berupa transkrip teks, sehingga informasi akustik dan prosodi tidak disertakan dalam pemodelan. Selain itu, area auditori primer pada otak manusia juga tidak diharapkan sepenuhnya dijelaskan oleh model.
+%     \item Analisis tingkat sirkuit (\textit{causal tracing}) tidak dilakukan karena ada di luar cakupan riset. Analisis per \textit{attention head} bersifat opsional jika memungkinkan.
+%     \item Perbandingan dengan kontrol hanya menunjukkan selisih, tidak membuktikan adanya hubungan kausal sinyal otak manusia terhadap kemampuan bahasa.
+% \end{enumerate}
 
 % --- Hipotesis ---
-\section{Hipotugas}
+\section{Hipotesis}
 \label{chap:pd_hipo}
-Hipotesis pada tugas akhir ini disusun berdasarkan premis-premis yang diperoleh dari latar belakang beserta rumusan masalah. Berikut tersaji premis tugas akhir ini:
+Berikut tersaji premis yang mengacu pada latar belakang dan rumusan masalah:
 
-\subsection*{Premis}
 \begin{enumerate}[label=P\arabic*.]
-    \item Representasi internal LLM selaras sebagian dengan aktivitas otak manusia saat memproses bahasa natural \autocite{goldstein2022shared, schrimpf2021neural}.
-    \item Hierarki lapisan model sejajar dengan hierarki korteks: lapisan lebih dalam selaras dengan area otak yang jauh dari korteks auditori \autocite{mischler2024contextual}.
-    \item Pada penalaran deduktif, proses \textit{brain-tuning} dengan sinyal otak (fMRI) asli memberi hasil lebih baik daripada sinyal otak yang diacak \autocite{xiao2026beyond}.
-    \item Kenaikan keselarasan global (dalam skor kecerdasan) tidak selalu sejalan dengan fungsionalitas LLM. Selain itu, fungsionalitas LLM stabil pada bobot \textit{loss} sinyal otak yang relatif kecil \autocite{xiao2026beyond}. Secara logis, kemampuan tersebut berpotensi mengalami penurunan pada bobot \textit{loss} yang besar. Hal ini dapat disebabkan oleh adanya dominasi objektif otak pada objektif bahasa.
-    \item Pada LLM ucapan (\textit{speech-LLM}), proses \textit{brain-tuning} terbukti dapat mengurangi pengaruh fitur tingkat rendah terhadap keselarasan \autocite{moussa2025improving}.
-    \item Dampak \textit{brain-tuning} terhadap pemahaman semantik LLM teks dan perubahan representasi per lapisan perlu dianalisis secara kuantitatif \autocite{negi2025brain}.
+\item Representasi LLM selaras sebagian dengan otak \autocite{goldstein2022shared}.
+\item Hierarki lapisan sejajar dengan hierarki korteks \autocite{mischler2024contextual}.
+\item Penalaran deduktif fMRI asli baik daripada fMRI acak \autocite{xiao2026beyond}.
+\item Fungsionalitas LLM stabil pada bobot \textit{loss} ($\label{sy:beta}\beta$) kecil \autocite{xiao2026beyond}.
+\item \textit{Brain-tuning} mengurangi efek fitur rendah LLM ucapan \autocite{moussa2025improving}.
+\item Efek \textit{brain-tuning} per lapisan perlu analisis kuantitatif \autocite{negi2025brain}.
 \end{enumerate}
 
 % \begin{enumerate}
@@ -97,38 +107,92 @@ Hipotesis pada tugas akhir ini disusun berdasarkan premis-premis yang diperoleh 
 %     \item Penelitian sebelumnya belum menerapkan \textit{brain-tuning} pada LLM modern berskala besar dengan kontrol ketat yang memisahkan kontribusi sinyal otak dari efek \textit{fine-tuning} lainnya.
 % \end{enumerate}
 
-\subsection*{Hipotesis}
-Berdasarkan premis-premis tersebut, berikut tersaji hipotesis tugas akhir berupa pemetaan tiap premis dengan dugaan-dugaan awal proses riset yang terukur untuk pembuktian secara teoritis terhadap seluruh keberjalanan pengerjaan tugas akhir:
-\begin{enumerate}[label=H\arabic*.]
-    \item Skor pemahaman semantik hilir model \textit{brain-tuning} fMRI lebih tinggi dari model \textit{fine-tuning} bahasa saja dan model yang sinyal otaknya diacak (P1, P3).
-    \begin{itemize}
-        \item[$H_{0}$:] Skor pemahaman semantik hilir model dengan \textit{brain-tuning} tidak lebih tinggi daripada skor pemahaman semantik kedua model kontrol tersebut.
-        \item[$H_{1}$:] Skor pemahaman semantik hilir model dengan \textit{brain-tuning} jelas lebih tinggi daripada skor pemahaman semantik kedua model kontrol tersebut.
-    \end{itemize}
-    \item Terdapat rentang bobot \textit{loss} sinyal otak yang teramati dalam menaikkan keselarasan otak tanpa penurunan berarti pada fungsionalitas model, sedangkan pada bobot \textit{loss} yang besar (di luar rentang) fungsionalitasnya menurun (P4).
-    \begin{itemize}
-        \item[$H_{0}$:] Tidak ditemukan rentang bobot \textit{loss} sinyal otak yang dapat menaikkan keselarasan otak tanpa penurunan fungsionalitas yang berarti. Fungsionalitas menurun di semua bobot, atau tidak menurun pada bobot besar.
-        \item[$H_{1}$:] Ditemukan rentang bobot \textit{loss} sinyal otak yang dapat menaikkan keselarasan otak tanpa penurunan berarti pada fungsionalitas model, sedangkan pada bobot yang besar (di luar rentang) fungsionalitasnya menurun.
-    \end{itemize}
-    \item Perubahan representasi ($1-$CKA terhadap model awal) pada lapisan awal hingga tengah ($\le \ell^*$) lebih besar daripada pada lapisan di atas $\ell^*$, dan juga lebih besar daripada model yang diberi \textit{fine-tuning} pada bahasa saja (P2, P6).
-    \begin{itemize}
-        \item[$H_{0}$:] Perubahan pada lapisan awal hingga tengah tidak lebih besar daripada lapisan di atasnya atau juga tidak lebih besar daripada model bahasa saja.
-        \item[$H_{1}$:] Perubahan pada lapisan awal hingga tengah jelas lebih besar daripada lapisan di atasnya dan juga jelas lebih besar daripada model bahasa saja.
-    \end{itemize}
-    \item Kenaikan keselarasan pada ROI (\textit{Region of Interest}) kategorikal seperti area otak tingkat tinggi terbukti lebih besar daripada area auditori primer otak (P2).
-    \begin{itemize}
-        \item[$H_{0}$:] Kenaikan keselarasan pada ROI (\textit{Region of Interest}) seperti area otak tingkat tinggi terbukti sama/lebih kecil daripada di area auditori primer.
-        \item[$H_{1}$:] Kenaikan keselarasan pada ROI (\textit{Region of Interest}) seperti area otak tingkat tinggi jelas terbukti lebih besar daripada di area auditori primer.
-    \end{itemize}
-    \item Porsi keselarasan yang dijelaskan fitur teks tingkat rendah menurun setelah \textit{brain-tuning} pada fMRI asli dan tidak menurun pada fMRI yang diacak (P5).
-    \begin{itemize}
-        \item[$H_{0}$:] Porsi keselarasan dari fitur teks tingkat rendah tidak menurun setelah \textit{brain-tuning} fMRI asli, atau penurunannya sepadan dengan fMRI acak.
-        \item[$H_{1}$:] Porsi keselarasan dari fitur teks tingkat rendah ikut menurun setelah \textit{brain-tuning} fMRI asli, serta penurunannya lebih besar dari fMRI acak.
-    \end{itemize}
-\end{enumerate}
+Dari premis, berikut hipotesis tugas akhir dirumuskan pada Tabel \ref{tab:pd_hipotesis}:
 
-Tiap hipotesis juga merupakan pemetaan dari setiap poin rumusan masalah di Subbab \ref{chap:pd_rm} yakni: (1) RM2 dipetakan pada H1 dan H2, (2) RM3 dipetakan pada H3, H4, dan H5, (3) RM1 tidak dipetakan pada H manapun karena bersifat perancangan.
-\vfill
+% Preamble: \usepackage{longtable}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1\dimexpr\textwidth-10\tabcolsep\relax}}
+{\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{P{0.07} | P{0.33} | P{0.25} | P{0.10} | P{0.25}}
+\caption{Hipotesis dan kriteria uji}\label{tab:pd_hipotesis}\\
+\hline
+\textbf{Kode} & \textbf{Hipotesis alternatif ($\label{sy:H0}H_1$)} & \textbf{Hipotesis nol ($H_0$)} & \textbf{Premis} & \textbf{Uji} \\
+\hline
+\endfirsthead
+
+\multicolumn{5}{l}{\textit{Tabel \thetable\ (lanjutan)}} \\
+\hline
+\textbf{Kode} & \textbf{Hipotesis alternatif ($H_1$)} & \textbf{Hipotesis nol ($H_0$)} & \textbf{Premis} & \textbf{Uji} \\
+\hline
+\endhead
+
+\hline
+\endfoot
+
+H1 & Skor pemahaman semantik hilir model \textit{brain-tuning} (fMRI asli) lebih tinggi secara signifikan dari model \textit{fine-tuning} bahasa saja dan model dengan sinyal otak acak. & Skor model \textit{brain-tuning} tidak lebih tinggi dari kedua model kontrol. & P1, P3 & STS-B, WiC, RTE/\label{ab:MNLI}MNLI, HellaSwag; uji t berpasangan antar-\textit{seed}, koreksi \label{ab:FDR}FDR. \\
+\hline
+H2 & Ada rentang bobot $\beta$ yang menaikkan keselarasan otak tanpa penurunan berarti pada fungsionalitas, sedang pada $\beta$ besar fungsionalitas menurun. & Tidak ada rentang $\beta$ yang menaikkan keselarasan tanpa penurunan fungsionalitas berarti, atau fungsionalitas tidak menurun pada $\beta$ besar. & P4 & Keselarasan, skor semantik, MMLU/\textit{perplexity} pada $\beta$; ambang diatur sebelum eksperimen (usul: 2 simpang baku antar-\textit{seed} pada $\beta = 0$). \\
+\hline
+H3 & Pada lapisan di atas $\label{sy:ell}\ell^*$ (tanpa LoRA), perubahan representasi ($1-$\label{ab:CKA}CKA terhadap model awal) model \textit{brain-tuning} (fMRI asli) lebih besar secara signifikan dari model bahasa saja dan model fMRI acak. & Perubahan pada lapisan di atas $\ell^*$ model \textit{brain-tuning} tidak lebih besar dari kedua model kontrol. & P2, P6; LoRA sampai $\ell^*$ & $1-$CKA tiap lapisan $> \ell^*$ pada cerita uji; uji berpasangan antar-\textit{seed}, koreksi FDR antar lapisan. \\
+\hline
+H4 & Kenaikan keselarasan (selisih \textit{brain score}) pada lapisan $\ell^*$ di area tingkat tinggi lebih besar dari auditori primer. & Kenaikan di area tingkat tinggi sama atau lebih kecil dari area auditori primer. & P2 & $\label{sy:dsl}\Delta s$ per partisipan; uji Wilcoxon berpasangan antar-partisipan, koreksi FDR. \\
+\hline
+H5 & Porsi keselarasan fitur rendah menurun setelah \textit{brain-tuning}, dan penurunannya lebih besar dari fMRI acak. & Porsi tidak menurun setelah \textit{brain-tuning} fMRI asli, atau penurunannya sepadan dengan fMRI acak. & P5 & Porsi \label{sy:f}$f$ sebelum--sesudah; uji Wilcoxon antar-partisipan. \\
+\end{longtable}
+}
+
+% \begin{table}[h]
+%   \centering
+%   \caption{Hipotesis dan kriteria uji}
+%   \label{tab:pd_hipotesis}
+%   \footnotesize
+% %   \setlength{\tabcolsep}{3pt}
+%   \begin{tabularx}{\textwidth}{ p{5cm} | X | p{0.9cm} | p{2.8cm}}
+%     \hline
+%     \textbf{Hipotesis alternatif} & \textbf{Hipotesis nol} & \textbf{P} & \textbf{Uji} \\
+%     \hline
+%     \textbf{H1}. Skor pemahaman semantik hilir model \textit{brain-tuning} (fMRI asli) lebih tinggi dari model \textit{fine-tuning} bahasa saja dan dengan fMRI acak. & Skor model \textit{brain-tuning} tidak lebih tinggi dari kedua model kontrol. & P1, P3 & STS-B, WiC, RTE/MNLI, HellaSwag; uji t antar-\textit{seed}, koreksi FDR. \\
+%     \hline
+%     \textbf{H2}. Ada rentang bobot $\beta$ yang menaikkan keselarasan otak tanpa penurunan pada fungsionalitas, sedang pada $\beta$ besar menurun. & Tidak ada rentang $\beta$ yang menaikkan keselarasan tanpa penurunan fungsionalitas berarti, atau tidak menurun pada $\beta$ besar. & P4 & Keselarasan, skor semantik, MMLU/\textit{perplexity} pada $\beta$; ambang diatur sebelum eksperimen (usul: 2 simpangan baku antar-\textit{seed} di $\beta = 0$). \\
+%     \hline
+%     \textbf{H3}. Pada lapisan di atas $\ell^*$ (tanpa LoRA), perubahan representasi ($1-$CKA terhadap model awal) model \textit{brain-tuning} (fMRI asli) lebih besar dari model bahasa saja dan model fMRI acak. & Perubahan lapisan di atas $\ell^*$ model \textit{brain-tuning} tidak lebih besar dari kedua model kontrol. & P2, P6; LoRA sampai $\ell^*$ & $1-$CKA tiap lapisan $> \ell^*$ pada cerita uji; uji antar-\textit{seed}, koreksi FDR antar lapisan. \\
+%     \hline
+%     \textbf{H4}. Kenaikan keselarasan pada lapisan $\ell^*$ di area tingkat tinggi lebih besar dari area auditori primer. & Kenaikan di area tingkat tinggi sama atau lebih kecil dari auditori primer. & P2 & $\Delta s$ per partisipan; uji Wilcoxon antar-partisipan, koreksi FDR. \\
+%     \hline
+%     \textbf{H5}. Porsi keselarasan fitur rendah menurun setelah \textit{brain-tuning}, penurunan lebih besar dari fMRI acak. & Porsi tidak menurun setelah \textit{brain-tuning}, atau sepadan dengan fMRI acak. & P5 & Porsi $f$ sebelum--sesudah; uji Wilcoxon antarpartisipan. \\
+%     \hline
+%   \end{tabularx}
+% \end{table}
+% \begin{enumerate}[label=H\arabic*.]
+%     \item Skor pemahaman semantik hilir model \textit{brain-tuning} fMRI lebih tinggi dari model \textit{fine-tuning} bahasa saja dan model yang sinyal otaknya diacak (P1, P3).
+%     \begin{itemize}
+%         \item[$H_{0}$:] Skor pemahaman semantik hilir model dengan \textit{brain-tuning} tidak lebih tinggi daripada skor pemahaman semantik kedua model kontrol tersebut.
+%         \item[$H_{1}$:] Skor pemahaman semantik hilir model dengan \textit{brain-tuning} jelas lebih tinggi daripada skor pemahaman semantik kedua model kontrol tersebut.
+%     \end{itemize}
+%     \item Terdapat rentang bobot \textit{loss} sinyal otak yang teramati dalam menaikkan keselarasan otak tanpa penurunan berarti pada fungsionalitas model, sedangkan pada bobot \textit{loss} yang besar (di luar rentang) fungsionalitasnya menurun (P4).
+%     \begin{itemize}
+%         \item[$H_{0}$:] Tidak ditemukan rentang bobot \textit{loss} sinyal otak yang dapat menaikkan keselarasan otak tanpa penurunan fungsionalitas yang berarti. Fungsionalitas menurun di semua bobot, atau tidak menurun pada bobot besar.
+%         \item[$H_{1}$:] Ditemukan rentang bobot \textit{loss} sinyal otak yang dapat menaikkan keselarasan otak tanpa penurunan berarti pada fungsionalitas model, sedangkan pada bobot yang besar (di luar rentang) fungsionalitasnya menurun.
+%     \end{itemize}
+%     \item Perubahan representasi ($1-$CKA terhadap model awal) pada lapisan awal hingga tengah ($\le \ell^*$) lebih besar daripada pada lapisan di atas $\ell^*$, dan juga lebih besar daripada model yang diberi \textit{fine-tuning} pada bahasa saja (P2, P6).
+%     \begin{itemize}
+%         \item[$H_{0}$:] Perubahan pada lapisan awal hingga tengah tidak lebih besar daripada lapisan di atasnya atau juga tidak lebih besar daripada model bahasa saja.
+%         \item[$H_{1}$:] Perubahan pada lapisan awal hingga tengah jelas lebih besar daripada lapisan di atasnya dan juga jelas lebih besar daripada model bahasa saja.
+%     \end{itemize}
+%     \item Kenaikan keselarasan pada ROI (\textit{Region of Interest}) kategorikal seperti area otak tingkat tinggi terbukti lebih besar daripada area auditori primer otak (P2).
+%     \begin{itemize}
+%         \item[$H_{0}$:] Kenaikan keselarasan pada ROI (\textit{Region of Interest}) seperti area otak tingkat tinggi terbukti sama/lebih kecil daripada di area auditori primer.
+%         \item[$H_{1}$:] Kenaikan keselarasan pada ROI (\textit{Region of Interest}) seperti area otak tingkat tinggi jelas terbukti lebih besar daripada di area auditori primer.
+%     \end{itemize}
+%     \item Porsi keselarasan yang dijelaskan fitur teks tingkat rendah menurun setelah \textit{brain-tuning} pada fMRI asli dan tidak menurun pada fMRI yang diacak (P5).
+%     \begin{itemize}
+%         \item[$H_{0}$:] Porsi keselarasan dari fitur teks tingkat rendah tidak menurun setelah \textit{brain-tuning} fMRI asli, atau penurunannya sepadan dengan fMRI acak.
+%         \item[$H_{1}$:] Porsi keselarasan dari fitur teks tingkat rendah ikut menurun setelah \textit{brain-tuning} fMRI asli, serta penurunannya lebih besar dari fMRI acak.
+%     \end{itemize}
+% \end{enumerate}
+
+% Tiap hipotesis juga merupakan pemetaan dari setiap poin rumusan masalah di Subbab \ref{chap:pd_rm} yakni: (1) RM2 dipetakan pada H1 dan H2, (2) RM3 dipetakan pada H3, H4, dan H5, (3) RM1 tidak dipetakan pada H manapun karena bersifat perancangan.
+% \vfill
 
 
 % \begin{enumerate}
@@ -143,31 +207,56 @@ Tiap hipotesis juga merupakan pemetaan dari setiap poin rumusan masalah di Subba
 
 % --- Metodologi ---
 \section{Metodologi}
-Tugas akhir ini menggunakan pendekatan penelitian eksperimental dengan desain kontrol yang ketat. Tahapan yang dilalui adalah sebagai berikut:
-\begin{enumerate}
-    \item \textbf{Investigasi latar belakang:} Mengumpulkan informasi dari beberapa riset relevan terkait \textit{brain-tuning} fMRI pada LLM yang berfungsi sebagai investigasi fakta kebaruan. Fakta tersebut direpresentasikan sebagai celah riset yang potensial untuk pengembangan lanjutan. Selain itu, fakta tersebut juga menjadi basis utama penyusunan rumusan masalah, tujuan, serta hipotesis tugas akhir. 
-    \item \textbf{Studi literatur:} Menelaah sejumlah literatur mengenai sumber daya yang digunakan dalam pengerjaan tugas akhir. Sumber daya tersebut mencakup LLM sebagai model basis, fMRI naturalistik sebagai dataset utama, teknik \textit{fine-tuning} parameter efisien (PEFT) dengan LoRA, mekanisme pengaplikasian \textit{brain-tuning}, skor keselaran beserta representasi per lapisan model dan per ROI, serta \textit{benchmark} yang digunakan dalam mengevaluasi pemahaman semantik dengan tugas hilir. Selain itu, juga tersaji pengetahuan umum yang mendasari riset serta literatur terdahulu sebagai tolok ukur pengerjaan. Literatur diperoleh dari pencarian jurnal Q1 dan Q2 di Scopus dan sejumlah artikel dari berbagai sumber seperti ArXiv, IEEE Xplore, serta arsip terbuka lainnya.
-    \item \textbf{Analisis kebutuhan dan pemilihan solusi:} Menentukan kebutuhan fungsional dan nonfungsional, alternatif dan pemilihan model, strategi \textit{fine-tuning}, dan objektif. Tahapan ini akan dipaparkan secara komprehensif pada Bab \ref{chap:analisis-masalah}.
-    \item \textbf{Perancangan:} Membagi data latih dengan cerita yang tersedia, memilih data validasi penentu \textit{hyperparameter}, menguji data yang belum pernah digunakan, merancang objektif/\textit{loss} gabungan (\textit{loss} model dan otak), dan membangun tiga varian model: (1) \textit{brain-tuning} sebagai \textit{baseline}, serta \textit{fine-tuning} (2) bahasa saja dan (3) fMRI acak sebagai kontrol, dengan penyetaraan komputasi.
-    \item \textbf{Implementasi:} Membangun \textit{pipeline} \textit{fine-tuning} LoRA (dan QLoRA secara opsional untuk model 4--8 miliar parameter) dengan pustaka PyTorch dan Hugging Face (\textit{Transformers} dan PEFT) pada platform Kaggle dengan GPU 16 GB (P100 atau T4). Bobot model diperoleh dari Kaggle Models, sedangkan konfigurasi, versi, dan \textit{random seed} dicatat untuk menjaga reprodusibilitas.
-    \item \textbf{Evaluasi:} Membandingkan \textit{benchmark} pemahaman semantik (STS-B, WiC atau SuperGLUE, RTE atau MNLI, HellaSwag, MMLU, Perplexity), pengujian signifikansi dengan beberapa \textit{seed}, analisis per lapisan model dan per area otak, validasi lintas dataset (opsional), serta pengujian hipotesis (Subbab \ref{chap:pd_hipo}).
-    \item \textbf{Penarikan kesimpulan dan saran:} Menyimpulkan seluruh hasil pengujian terhadap hipotesis serta merumuskan saran strategis untuk penelitian lanjutan.
-\end{enumerate}
-\vfill % memaksa konten di atas berada di bagian atas halaman
+Tugas akhir ini menggunakan pendekatan penelitian eksperimental dengan desain kontrol yang ketat. Tahapan yang dilalui dirangkum pada Tabel \ref{tab:pd_metodologi}:
+% Preamble: kolom 3 lebar (6 = 2 x jumlah kolom)
+\newcolumntype{Q}[1]{>{\raggedright\arraybackslash}p{#1\dimexpr\textwidth-6\tabcolsep\relax}}
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.2}   
+\begin{longtable}{Q{0.17} | Q{0.55} | Q{0.28}}
+\caption{Tahapan penelitian}\label{tab:pd_metodologi}\\
+\hline
+\textbf{Tahap} & \textbf{Kegiatan} & \textbf{Keluaran} \\
+\hline
+\endfirsthead
+
+\multicolumn{3}{l}{\textit{Tabel \thetable\ (lanjutan)}} \\
+\hline
+\textbf{Tahap} & \textbf{Kegiatan} & \textbf{Keluaran} \\
+\hline
+\endhead
+
+\hline
+\endfoot
+
+1. Investigasi latar belakang & Mengumpulkan riset \textit{brain-tuning} fMRI pada LLM untuk menemukan celah riset, yang menjadi dasar rumusan masalah, tujuan, dan hipotesis. & Celah riset, RM, dan hipotesis \\
+\hline
+2. Studi literatur & Menelaah LLM, fMRI naturalistik, PEFT (LoRA), mekanisme \textit{brain-tuning}, skor keselarasan per lapisan dan \label{ab:ROI}ROI, serta \textit{benchmark} hilir. Sumber: Scopus (Q1--Q2), arXiv, IEEE Xplore, dan arsip terbuka. & Bab \ref{chap:studi-literatur} \\
+\hline
+3. Analisis dan pemilihan solusi & Menentukan kebutuhan fungsional dan nonfungsional, serta memilih model, strategi \textit{fine-tuning}, objektif, dan lapisan target. & Bab \ref{chap:analisis-masalah} \\
+\hline
+4. Perancangan & Membagi cerita menjadi data latih, validasi, dan uji; merancang \textit{loss} gabungan; membangun tiga kondisi: \textit{brain-tuning} (fMRI asli), bahasa saja, dan fMRI acak (per blok sebagai utama, per \label{ab:TR}TR sebagai tambahan) dengan penyetaraan komputasi. & Bab \ref{chap:desain-konsep-solusi} \\
+\hline
+5. Implementasi & Membangun \textit{pipeline} LoRA (QLoRA opsional pada model 4--8B) dengan PyTorch dan Hugging Face (Transformers, PEFT) pada Google Colab Pro; \textit{seed}, versi, dan konfigurasi dicatat untuk reprodusibilitas. & Model terlatih \\
+\hline
+6. Evaluasi & Membandingkan \textit{benchmark} semantik dan fungsionalitas, menganalisis per lapisan dan area otak, serta menguji hipotesis dengan beberapa \textit{seed}. & Tabel hasil dan analisis (Subbab \ref{chap:pd_hipo} dan Subbab \ref{sec:ds_evaluasi_analisis}) \\
+\hline
+7. Kesimpulan dan saran & Menyimpulkan hasil uji hipotesis dan menyusun saran penelitian lanjutan. & Laporan akhir \\
+\end{longtable}} % memaksa konten di atas berada di bagian atas halaman
 
 % --- Sistematika Penulisan ---
 \section{Sistematika Penulisan}
 Laporan tugas akhir ini disusun dengan sistematika penulisan sebagai berikut:
 \begin{enumerate}
-    \item \textbf{Bab I Pendahuluan:} Berisi latar belakang, rumusan masalah, tujuan, ruang lingkup, asumsi dan batasan, hipotesis, metodologi, serta sistematika laporan.
-    \item \textbf{Bab II Studi Literatur:} Berisi kajian  mengenai pengetahuan kasus, landasan teori (LLM dan \textit{Transformer}, \textit{fine-tuning} dan LoRA, fMRI dan BOLD, \textit{encoding} model, \textit{brain-alignment} dan objektif, analisis per lapis, evaluasi semantik), serta penelitian terkait sebagai penegasan posisi riset tugas akhir ini.
-    \item \textbf{Bab III Analisis Masalah:} Berisi analisis terhadap kondisi aktual, kebutuhan fungsional dan nonfungsional, alternatif solusi, dan pengukuhan solusi akhir.
-    \item \textbf{Bab IV Desain Konsep Solusi:} Berisi konsep solusi terpilih, yaitu alur \textit{brain-tuning} (data, model, dan objektif gabungan \textit{loss}), desain kondisi kontrol, serta rancangan evaluasi dan analisis untuk membuktikan kebenaran tiap hipotesis.
-    \item \textbf{Bab V Rencana Selanjutnya:} Berisi rencana pelaksanaan tugas akhir, tahapan implementasi dan evaluasi, jadwal pengerjaan, serta risiko dan mitigasinya.
-    % \item \textbf{Bab V Implementasi}: Berisi proses implementasi kerangka \textit{fine-tuning} LoRA, teknologi yang digunakan, serta konfigurasi eksperimen.
-    % \item \textbf{Bab IV Perancangan}: Berisi perancangan objektif gabungan \textit{loss} dari bahasa dan \textit{loss} dari penyelarasan otak manusia (\textit{brain-alignment}), serta desain kontrol eksperimen model \textit{brain-tuning}.
-    % \item \textbf{Bab VI Evaluasi:} Berisi metode pengujian, hasil perbandingan model \textit{brain-tuning} dan kontrol, analisis representasi per-lapis, serta pembahasan terhadap hipotesis.
-    % \item \textbf{Bab VII Kesimpulan dan Saran:} Berisi kesimpulan dari hasil tugas akhir dan saran untuk pengembangan lebih lanjut.
-    \item \textbf{Daftar Pustaka:} Berisi daftar referensi yang dipakai guna menyusun laporan.
-    \item \textbf{Lampiran:} Berisi dokumen pendukung yang tidak disertakan dalam naskah utama riset guna menjaga alur baca tanpa mengurangi kelengkapan informasi.
+\item \textbf{Bab I Pendahuluan:} Berisi latar belakang, rumusan masalah, tujuan, ruang lingkup, hipotesis, metodologi, dan sistematika.
+\item \textbf{Bab II Studi Literatur:} Berisi pengetahuan kasus, landasan teori, penelitian terkait, dan landasan perumusan hipotesis.
+\item \textbf{Bab III Analisis Masalah:} Berisi analisis kondisi aktual, kebutuhan, alternatif solusi, dan pemilihan solusi.
+\item \textbf{Bab IV Desain Konsep Solusi:} Berisi konsep solusi (alur \textit{brain-tuning}, kondisi kontrol, serta evaluasi dan analisis tiap hipotesis).
+\item \textbf{Bab V Rencana Selanjutnya:} Berisi rencana implementasi dan evaluasi, jadwal, serta risiko dan mitigasinya.
+% \item \textbf{Bab V Implementasi}: Berisi proses implementasi kerangka \textit{fine-tuning} LoRA, teknologi yang digunakan, serta konfigurasi eksperimen.
+% \item \textbf{Bab IV Perancangan}: Berisi perancangan objektif gabungan \textit{loss} dari bahasa dan \textit{loss} dari penyelarasan otak manusia (\textit{brain-alignment}), serta desain kontrol eksperimen model \textit{brain-tuning}.
+% \item \textbf{Bab VI Evaluasi:} Berisi metode pengujian, hasil perbandingan model \textit{brain-tuning} dan kontrol, analisis representasi per-lapis, serta pembahasan terhadap hipotesis.
+% % \item \textbf{Bab VII Kesimpulan dan Saran:} Berisi kesimpulan dari hasil tugas akhir dan saran untuk pengembangan lebih lanjut.
+% \item \textbf{Daftar Pustaka:} Berisi daftar referensi laporan.
+% \item \textbf{Lampiran:} Berisi dokumen pendukung di luar naskah utama.
 \end{enumerate}

@@ -10,7 +10,7 @@
 % \item	Analisis risiko dan mitigasi, misalnya tindakan selanjutnya jika ada yang tidak berjalan sesuai rencana.
 % \end{enumerate}
 
-Bab ini memaparkan rencana operasional untuk merealisasikan rancangan solusi pada Bab \ref{chap:desain-solusi}. Cakupan pembahasan meliputi spesifikasi lingkungan komputasi dan tahapan implementasi, estimasi anggaran waktu GPU, protokol pengujian verifikasi serta validasi statistik beserta keterbatasannya, jadwal pelaksanaan tugas akhir, dan analisis risiko beserta rencana mitigasinya.
+Bab ini memaparkan rencana operasional untuk merealisasikan rancangan pada Bab \ref{chap:desain-konsep-solusi}, yang meliputi lingkungan dan tahapan implementasi, anggaran waktu GPU, protokol pengujian, jadwal, serta analisis risiko beserta mitigasinya.
 
 % ============================================================================================
 \section{Rencana Lingkungan dan Tahapan Implementasi}
@@ -19,36 +19,36 @@ Bab ini memaparkan rencana operasional untuk merealisasikan rancangan solusi pad
 \subsection{Infrastruktur Komputasi, Data, dan Pustaka Perangkat Lunak}
 \label{sub:rs_lingkungan}
 
-Seluruh proses pelatihan dan evaluasi dirancang agar berjalan tanpa biaya tambahan (gratis) pada platform \textbf{Kaggle} sesuai batasan KNF-01:
+Seluruh proses pelatihan dan evaluasi dirancang agar berjalan pada platform \textbf{Google Colab Pro} sesuai batasan KNF-01:
 \begin{itemize}
-  \item \textbf{Sumber daya komputasi dan biaya.} Eksperimen memanfaatkan akselerator GPU bawaan Kaggle berkapasitas VRAM 16 GB, yaitu NVIDIA Tesla P100 (16 GB) atau konfigurasi dual NVIDIA Tesla T4 ($2 \times 16\text{ GB}$), dengan kuota penggunaan mingguan standar sekitar 30 jam GPU dan batas durasi maksimum 9--12 jam per sesi. Biaya operasional utama adalah Rp0 (gratis); layanan komputasi awan berbayar seperti Google Colab Pro atau penyewaan GPU eksternal hanya disiapkan sebagai cadangan darurat apabila kuota mingguan tidak mencukupi pada fase akhir.
-  \item \textbf{Ketersediaan bobot model.} Bobot model dasar \textit{pretrained} (Qwen3-4B sebagai model utama, Llama-3-8B atau Llama-3.1-8B sebagai model pembanding, dan Mistral-7B sebagai model opsional) diunduh langsung melalui repositori \textbf{Kaggle Models} atau \textbf{Hugging Face Hub} sehingga tidak membebani penyimpanan lokal maupun waktu unggah.
-  \item \textbf{Akuisisi dan format dataset.} Dataset fMRI naturalistik \textcite{lebel2023natural} diunduh dari repositori publik OpenNeuro (\texttt{ds003020}) pada bagian data turunan (\textit{derivatives}) yang telah melalui prapemrosesan permukaan korteks serta transkrip penyelarasan waktu (\texttt{TextGrid}/JSON). Berkas respons BOLD berformat HDF5/NumPy dipetakan ke memori secara bertahap per cerita dan per partisipan untuk menjaga konsumsi RAM tetap rendah.
-  \item \textbf{Tumpukan perangkat lunak (\textit{software stack}).} Implementasi dibangun menggunakan bahasa pemrograman Python dengan pustaka utama \textbf{PyTorch} ($\ge 2{,}2$), \textbf{Hugging Face Transformers} ($\ge 4{,}45$), \textbf{PEFT} ($\ge 0{,}12$) untuk konfigurasi LoRA, \textbf{bitsandbytes} ($\ge 0{,}43$) untuk kuantisasi 4-bit QLoRA apabila diperlukan pada model 8B, serta \textbf{scikit-learn} dan \textbf{himawari/himalaya} (atau implementasi matriks terregularisasi PyTorch) untuk \textit{ridge} dan \textit{banded ridge regression}. Seluruh versi pustaka, berkas konfigurasi YAML, dan \textit{random seed} dicatat otomatis pada setiap \textit{run} (KNF-02, KNF-07).
+\item \textbf{Sumber daya komputasi dan biaya.} GPU tunggal Google Colab Pro dengan VRAM 16--24 GB (NVIDIA T4 16 GB atau L4 24 GB), batas hingga 24 jam per sesi, dan paket standar 100 \textit{Compute Units} per bulan. Unit tambahan atau GPU eksternal hanya cadangan.
+\item \textbf{Ketersediaan bobot model.} Bobot \textit{pretrained} (Qwen3-4B sebagai model utama, Llama-3-8B atau Llama-3.1-8B sebagai pembanding, dan Mistral-7B sebagai opsional) diunduh dari \textbf{Hugging Face Hub}.
+\item \textbf{Akuisisi dan format dataset.} Dataset \textcite{lebel2023natural} diunduh dari OpenNeuro (\texttt{ds003020}) pada data turunan yang telah dipraproses beserta transkrip berpenanda waktu (\texttt{TextGrid}/JSON). Respons BOLD (HDF5/NumPy) dibaca bertahap per cerita dan per partisipan untuk menjaga konsumsi \label{ab:RAM}RAM.
+\item \textbf{Tumpukan perangkat lunak (\textit{software stack}).} Python dengan \textbf{PyTorch} ($\ge 2{,}2$), \textbf{Transformers} ($\ge 4{,}45$), \textbf{PEFT} ($\ge 0{,}12$), \textbf{bitsandbytes} ($\ge 0{,}43$) untuk QLoRA, serta \textbf{scikit-learn} dan \textbf{himalaya} untuk \textit{ridge} dan \textit{banded ridge}. Versi pustaka, konfigurasi, dan \textit{seed} dicatat pada setiap \textit{run} (KNF-02, KNF-07).
 \end{itemize}
 
 \subsection{Tahapan Implementasi dan Konfigurasi Awal}
 \label{sub:rs_tahapan}
 
-Implementasi dibagi ke dalam empat tahap berurutan:
+% Implementasi dibagi ke dalam empat tahap berurutan:
 \begin{enumerate}
-  \item \textbf{Tahap 1: Penyiapan \textit{pipeline} data dan \textit{baseline} model awal.} Membangun modul pembacaan transkrip dan respons BOLD \textcite{lebel2023natural}, partisi 22/4/1 cerita, perhitungan \textit{noise ceiling} $c_v$, ekstraksi token terakhir, \textit{downsampling} Lanczos, dan penundaan FIR. Pada tahap ini dilakukan pemindaian \textit{brain score} seluruh lapisan model awal untuk menetapkan $\ell^*$ dan menghasilkan tolok ukur awal ($s^{\text{awal}}_{\ell,q}$, $X^{\text{awal}}_\ell$, dan skor tugas hilir awal).
-  \item \textbf{Tahap 2: Uji pendahuluan (\textit{pilot run}) dan kalibrasi \textit{hyperparameter}.} Menjalankan pelatihan skala awal pada model utama Qwen3-4B untuk mengukur waktu eksekusi aktual serta puncak penggunaan VRAM. Konfigurasi awal mengacu pada \textcite{xiao2026beyond} dan \textcite{negi2025brain}, yakni optimizer AdamW dengan laju belajar awal sekitar $1 \times 10^{-4}$ (\textit{cosine decay} dan \textit{warmup} 5--10\%), peringkat LoRA $r \in \{8, 16\}$ dengan $\alpha = 2r$, serta temperatur NT-Xent $\tau = 0{,}1$. Hasil uji pendahuluan digunakan untuk mengunci rentang titik sapuan $\beta$ dan memutuskan penggunaan LoRA 16-bit atau QLoRA 4-bit pada model 8B.
-  \item \textbf{Tahap 3: Eksekusi eksperimen utama dan kontrol.} Menjalankan pelatihan lintas tiga kondisi (bahasa saja $\beta=0$, fMRI asli $\beta>0$, dan fMRI acak \textit{TR-shuffled}) pada dua objektif utama (Cosine dan NT-Xent), beberapa nilai $\beta$, serta pengulangan \textit{random seed} untuk Qwen3-4B dan Llama-3/3.1-8B, ditambah kontrol sekunder \textit{block-shuffled} pada konfigurasi terpilih.
-  \item \textbf{Tahap 4: Evaluasi hilir dan analisis internal.} Menjalankan \textit{linear probing} 5 \textit{seed} (STS-B, WiC, RTE/MNLI), evaluasi deterministik (HellaSwag, MMLU, \textit{Perplexity}), serta perhitungan $\Delta s_{\ell,q}$, $1-\text{CKA}$, skor hierarki $H$, dan dekomposisi variansi $f$. Komponen opsional (ablasi MSE, analisis per \textit{attention head} KF-12, model Mistral-7B, dan dataset \textit{Narratives}) dikerjakan hanya apabila kuota dan waktu tersisa setelah komponen inti tuntas (KNF-08).
+\item \textbf{Tahap 1: Penyiapan \textit{pipeline} data dan \textit{baseline} model awal.} Pembacaan data, partisi 22/4/1 cerita, $c_v$, ekstraksi fitur (token terakhir, Lanczos, FIR), dan pemindaian \textit{brain score} seluruh lapisan model awal untuk menetapkan $\ell^*$ dan tolok ukur awal ($s^{\text{awal}}_{\ell,q}$, $X^{\text{awal}}_\ell$, skor hilir awal).
+\item \textbf{Tahap 2: Uji pendahuluan (\textit{pilot run}) dan kalibrasi \textit{hyperparameter}.} Pelatihan awal pada Qwen3-4B untuk mengukur waktu dan puncak VRAM, dengan konfigurasi mengacu pada \textcite{xiao2026beyond} dan \textcite{negi2025brain}: AdamW dengan laju belajar sekitar $1 \times 10^{-4}$ (\textit{cosine decay}, \textit{warmup} 5--10\%), $r \in \{8, 16\}$ dengan $\alpha = 2r$, dan $\tau = 0{,}1$. Hasilnya mengunci rentang $\beta$ dan memutuskan LoRA atau QLoRA pada model 8B.
+\item \textbf{Tahap 3: Eksekusi eksperimen utama dan kontrol.} Pelatihan tiga kondisi (bahasa saja, fMRI asli, fMRI acak \textit{block-shuffled}) pada dua objektif utama, beberapa nilai $\beta$, dan beberapa \textit{seed} untuk Qwen3-4B dan Llama-3/3.1-8B, ditambah kontrol \textit{TR-shuffled} pada model utama dan satu nilai $\beta$.
+\item \textbf{Tahap 4: Evaluasi hilir dan analisis internal.} \textit{Linear probing} 5 \textit{seed} (STS-B, WiC, RTE/MNLI), evaluasi deterministik (HellaSwag, MMLU, \textit{Perplexity}), serta $\Delta s_{\ell,q}$, $1-\text{CKA}$, skor hierarki $H$, dan dekomposisi variansi $f$. Komponen opsional (ablasi MSE, KF-12, Mistral-7B, \textit{Narratives}) hanya bila kuota dan waktu tersisa (KNF-08).
 \end{enumerate}
 
 \subsection{Estimasi Anggaran Waktu GPU}
 \label{sub:rs_anggaran_gpu}
 
-Kebutuhan total waktu komputasi dihitung secara sistematis berdasarkan hasil pengukuran waktu per \textit{run} ($t_{\text{run}}$) pada uji pendahuluan Qwen3-4B menggunakan Persamaan \ref{eq:anggaran_gpu}:
-\begin{equation}
-  T_{\text{total}} = \sum_{m \in \mathcal{M}} \left( N_{\text{kondisi}} \times N_{\beta} \times N_{\text{obj}} \times N_{\text{seed}} \times t_{\text{run}}^{(m)} \right) + T_{\text{eval}}
-  \label{eq:anggaran_gpu}
+Kebutuhan total waktu komputasi diestimasi dari waktu per \textit{run} ($\label{sy:trun}t_{\text{run}}$) pada uji pendahuluan Qwen3-4B (Persamaan \ref{eq:anggaran_gpu}):
+\label{sy:Ttot}\label{sy:Nk}\begin{equation}
+T_{\text{total}} = \sum_{m \in \mathcal{M}} \left( N_{\text{kondisi}} \times N_{\beta} \times N_{\text{obj}} \times N_{\text{seed}} \times t_{\text{run}}^{(m)} \right) + T_{\text{eval}}
+\label{eq:anggaran_gpu}
 \end{equation}
 \eqcaption{Persamaan Estimasi Total Anggaran Waktu GPU}
 
-Dengan konfigurasi inti $N_{\text{kondisi}} = 3$ (bahasa saja $\beta=0$ dihitung satu kali per \textit{seed}, sementara fMRI asli dan acak dijalankan pada $N_{\beta} = 4$ nilai $\beta$ representatif setelah penyaringan awal sapuan), $N_{\text{obj}} = 2$ objektif utama (Cosine dan NT-Xent), $N_{\text{seed}} = 3$ pengulangan pada $N_{\text{subjek}} = 8$ partisipan (atau pelatihan gabungan lintas partisipan dengan kepala proyeksi $W_p^{(s)}$ per partisipan untuk efisiensi waktu), total waktu pelatihan dan evaluasi ($T_{\text{eval}}$) dikelola agar selaras dengan kuota mingguan Kaggle ($\approx 30\text{ jam/minggu}$). % TODO: masukkan angka t_run aktual (dalam menit/jam) setelah pilot run Qwen3-4B selesai dijalankan
+Dengan konfigurasi inti $N_{\text{kondisi}} = 3$ (bahasa saja $\beta=0$, fMRI asli, dan fMRI acak \textit{block-shuffled}), $N_{\beta} = 4$ nilai $\beta$ representatif untuk fMRI asli dan acak setelah penyaringan awal sapuan, $N_{\text{obj}} = 2$ objektif utama (Cosine dan NT-Xent), serta $N_{\text{seed}} = 5$ pengulangan acak, hasil kali $3 \times 4 \times 2 \times 5 = 120$ \textit{run} per model hanya merupakan batas atas. Kondisi bahasa saja tidak bergantung pada $\beta$ maupun objektif sehingga dijalankan satu kali per \textit{seed}, sehingga jumlah \textit{run} efektif per model adalah $(1 + 2 \times 4 \times 2) \times 5 = 85$. Kontrol tambahan \textit{TR-shuffled} menambah $5$ \textit{run} pada model utama (satu nilai $\beta$ dan satu objektif terpilih, lima \textit{seed}). Dengan dua model inti (Qwen3-4B dan Llama-3/3.1-8B), total sekitar $85 + 85 + 5 = 175$ \textit{run}, belum termasuk $T_{\text{eval}}$. Seluruh \textit{run} tersebut dijalankan pada $N_{\text{subjek}} = 10$ partisipan (atau pelatihan gabungan lintas partisipan dengan kepala proyeksi $W_p^{(s)}$ per partisipan untuk efisiensi waktu). Keseluruhan anggaran waktu pelatihan dan evaluasi ($T_{\text{eval}}$) dikelola dan dijadwalkan agar selaras dengan alokasi 100 \textit{Compute Units} bulanan pada layanan Google Colab Pro. % TODO: masukkan angka t_run aktual (dalam menit/jam) setelah pilot run Qwen3-4B selesai dijalankan
 
 % ============================================================================================
 \section{Rancangan Pengujian Verifikasi dan Validasi Statistik}
@@ -57,12 +57,12 @@ Dengan konfigurasi inti $N_{\text{kondisi}} = 3$ (bahasa saja $\beta=0$ dihitung
 \subsection{Pengujian Verifikasi Perangkat Lunak dan Alur Eksperimen}
 \label{sub:rs_verifikasi}
 
-Sebelum menyimpulkan hasil eksperimen, seluruh komponen perangkat lunak melewati empat pengujian verifikasi (\textit{sanity checks}) untuk menjamin integritas teknis:
+Sebelum menyimpulkan hasil, seluruh komponen melewati empat pengujian verifikasi (\textit{sanity checks}):
 \begin{enumerate}
-  \item \textbf{Verifikasi bebas kebocoran antarcerita.} Pengujian otomatis memeriksa irisan pengenal cerita antara partisi latih (22 cerita), validasi (4 cerita), dan uji (1 cerita) sehingga himpunan irisan bernilai kosong pada seluruh tahap ekstraksi fitur, pelatihan LoRA, dan regresi \textit{encoding}.
-  \item \textbf{Verifikasi ekuivalensi batas $\beta = 0$.} Memastikan bahwa menjalankan alur \textit{brain-tuning} dengan $\beta = 0$ menghasilkan lintasan nilai \textit{loss}, gradien adapter LoRA, dan bobot akhir yang identik secara numerik (dalam toleransi presisi \textit{floating-point}) dengan kondisi kontrol pelatihan bahasa saja.
-  \item \textbf{Verifikasi determinisme dan reprodusibilitas \textit{seed}.} Menjalankan ulang satu konfigurasi singkat dengan \textit{random seed} yang sama untuk memastikan nilai \textit{loss} dan skor evaluasi terulang secara konsisten (KNF-02).
-  \item \textbf{Verifikasi kewajaran \textit{brain score} model awal.} Memeriksa bahwa \textit{encoding model} pada LLM awal menghasilkan korelasi positif yang bermakna pada jaringan bahasa kortikal serta pola hierarki lapisan yang selaras dengan temuan \textcite{mischler2024contextual} sebelum pembaruan bobot dilakukan.
+\item \textbf{Bebas kebocoran antarcerita.} Pengujian otomatis memastikan irisan pengenal cerita antara partisi latih (22), validasi (4), dan uji (1) kosong pada ekstraksi fitur, pelatihan LoRA, dan regresi \textit{encoding}.
+\item \textbf{Ekuivalensi batas $\beta = 0$.} Alur \textit{brain-tuning} dengan $\beta = 0$ harus identik secara numerik (dalam toleransi \textit{floating-point}) dengan kontrol bahasa saja pada lintasan \textit{loss}, gradien adapter, dan bobot akhir.
+\item \textbf{Determinisme \textit{seed}.} Satu konfigurasi singkat dijalankan ulang dengan \textit{random seed} yang sama untuk memastikan \textit{loss} dan skor evaluasi terulang konsisten (KNF-02).
+\item \textbf{Verifikasi \textit{brain score} model awal.} Cek \textit{encoding} pada LLM awal memberi korelasi positif bermakna pada jaringan bahasa kortikal dan pola hierarki lapisan selaras dengan \textcite{mischler2024contextual} sebelum pembaruan bobot.
 \end{enumerate}
 
 \subsection{Validasi Hipotesis, Uji Statistik, dan Keterbatasan}
@@ -70,44 +70,44 @@ Sebelum menyimpulkan hasil eksperimen, seluruh komponen perangkat lunak melewati
 
 Pengujian hipotesis (H1--H5) dilakukan dengan prosedur statistik yang ketat:
 \begin{itemize}
-  \item \textbf{Uji statistik dan koreksi uji ganda.} Perbandingan antar-kondisi menggunakan \textbf{uji t berpasangan} (\textit{paired t-test}) satu arah atau dua arah sesuai rumusan hipotesis pada tingkat signifikansi $\alpha = 0{,}05$ \autocite{xiao2026beyond}. Untuk pengujian lintas banyak lapisan, banyak ROI, atau beberapa tugas hilir sekaligus, nilai-$p$ dikoreksi menggunakan prosedur \textbf{Benjamini--Hochberg False Discovery Rate (FDR)} pada tingkat $q = 0{,}05$. Unit sampel berpasangan adalah pengulangan \textit{random seed} ($N_{\text{seed}} = 3\text{--}5$) untuk metrik tingkat model ($\Delta_\ell$ dan skor tugas hilir), serta subjek partisipan ($N = 8$) untuk metrik berbasis aktivitas otak ($\Delta s_{\ell,q}$ dan porsi variansi $f$).
-  \item \textbf{Definisi operasional ambang H2.} Pada pengujian H2, penurunan fungsionalitas model didefinisikan sebagai "penurunan berarti" apabila rerata akurasi MMLU turun lebih dari $1{,}5$ poin persentase atau nilai \textit{Perplexity} meningkat lebih dari $5\%$ secara relatif dibandingkan kondisi kontrol bahasa saja ($\beta = 0$) pada \textit{seed} yang sama.
-  \item \textbf{Keterbatasan metodologis.} Interpretasi hasil tetap memperhatikan tiga batasan desain: (1) jumlah partisipan pada dataset \textcite{lebel2023natural} terbatas pada 8 orang sehingga daya uji statistik antarpartisipan bersifat moderat; (2) pemasangan LoRA hanya hingga lapisan $\ell^*$ menyebabkan perubahan pada lapisan $\ell > \ell^*$ bersifat tak langsung; dan (3) metrik skor hierarki $H$ merupakan adaptasi dari studi elektrofisiologi iEEG \autocite{mischler2024contextual} ke resolusi spasial-temporal fMRI sehingga diperlakukan sebagai analisis eksploratori.
+\item \textbf{Uji statistik dan koreksi uji ganda.} Perbandingan antar-kondisi pada unit \textit{seed} (H1--H3) menggunakan \textbf{uji t berpasangan} (\textit{paired t-test}) satu arah atau dua arah sesuai rumusan hipotesis pada tingkat signifikansi $\alpha = 0{,}05$ \autocite{xiao2026beyond}, sedangkan perbandingan pada unit partisipan (H4--H5) menggunakan \textbf{uji Wilcoxon berpasangan} sesuai Tabel \ref{tab:pd_hipotesis}. Untuk pengujian lintas banyak lapisan, banyak ROI, atau beberapa tugas hilir sekaligus, nilai-$p$ dikoreksi menggunakan prosedur \textbf{Benjamini--Hochberg False Discovery Rate (FDR)} pada tingkat $q = 0{,}05$. Unit sampel berpasangan adalah pengulangan \textit{random seed} ($N_{\text{seed}} = 5$) untuk metrik tingkat model ($\Delta_\ell$ dan skor tugas hilir), serta subjek partisipan ($N = 10$) untuk metrik berbasis aktivitas otak ($\Delta s_{\ell,q}$ dan porsi variansi $f$).
+\item \textbf{Definisi operasional ambang H2.} Pada pengujian H2, penurunan fungsionalitas model didefinisikan sebagai "penurunan berarti" apabila rerata akurasi MMLU turun lebih dari $1{,}5$ poin persentase atau nilai \textit{Perplexity} meningkat lebih dari $5\%$ secara relatif dibandingkan kondisi kontrol bahasa saja ($\beta = 0$) pada \textit{seed} yang sama.
+\item \textbf{Keterbatasan metodologis.} Interpretasi hasil tetap memperhatikan tiga batasan desain: (1) jumlah partisipan pada dataset \textcite{lebel2023natural} terbatas pada 10 orang sehingga daya uji statistik antarpartisipan bersifat moderat; (2) pemasangan LoRA hanya hingga lapisan $\ell^*$ menyebabkan perubahan pada lapisan $\ell > \ell^*$ bersifat tak langsung; dan (3) metrik skor hierarki $H$ merupakan adaptasi dari studi elektrofisiologi iEEG \autocite{mischler2024contextual} ke resolusi spasial-temporal fMRI sehingga diperlakukan sebagai analisis eksploratori.
 \end{itemize}
 
 % ============================================================================================
 \section{Jadwal Pelaksanaan Tugas Akhir}
 \label{sec:rs_jadwal}
 
-Pelaksanaan tugas akhir direncanakan berlangsung selama 16 minggu (satu semester akademik) yang terbagi menjadi tujuh paket kerja utama sebagaimana disajikan pada Tabel \ref{tab:rs_jadwal}.
+Pelaksanaan tugas akhir direncanakan berlangsung selama 16 minggu (satu semester akademik) yang terbagi menjadi tujuh kerja utama sebagaimana tersaji di Tabel \ref{tab:rs_jadwal}.
 
 \begin{table}[h]
-  \centering
-  \caption{Rencana jadwal pelaksanaan tugas akhir selama 16 minggu}
-  \label{tab:rs_jadwal}
-  \small
-  \setlength{\tabcolsep}{2.5pt}
-  \begin{tabularx}{\textwidth}{X | *{15}{>{\centering\arraybackslash}p{0.34cm} |} >{\centering\arraybackslash}p{0.34cm}}
-    \hline
-    \multirow{2}{=}{\textbf{Kegiatan Utama}} & \multicolumn{16}{c}{\textbf{Minggu ke-}} \\
-    \cline{2-17}
-     & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 & 16 \\
-    \hline
-    Penyiapan lingkungan Kaggle, unduh dataset \textcite{lebel2023natural}, dan \textit{pipeline} prapemrosesan fitur & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & & & & & & & \\
-    \hline
-    Ekstraksi \textit{baseline} model awal, penetapan $\ell^*$, dan pengujian verifikasi alur & & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & & & & & & \\
-    \hline
-    Uji pendahuluan (\textit{pilot run}) Qwen3-4B dan sapuan bobot $\beta$ (H2) & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & & & \\
-    \hline
-    Pelatihan utama (Cosine \& NT-Xent) beserta tiga kondisi kontrol lintas \textit{seed} pada Qwen3-4B & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & \\
-    \hline
-    Replikasi eksperimen utama pada model pembanding (Llama-3/3.1-8B) & & & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & \\
-    \hline
-    Evaluasi tugas hilir (\textit{probing} 5 \textit{seed}), analisis internal (CKA, ROI, $H$, $f$), dan uji statistik & & & & & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
-    \hline
-    Eksperimen opsional (KNF-08) serta penyusunan laporan akhir dan sidang & & & & & & & & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} \\
-    \hline
-  \end{tabularx}
+\centering
+\caption{Rencana jadwal pelaksanaan tugas akhir selama 16 minggu}
+\label{tab:rs_jadwal}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\textwidth}{X | *{15}{>{\centering\arraybackslash}p{0.34cm} |} >{\centering\arraybackslash}p{0.34cm}}
+  \hline
+  \multirow{2}{=}{\textbf{Kegiatan Utama}} & \multicolumn{16}{c}{\textbf{Minggu ke-}} \\
+  \cline{2-17}
+    & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 & 16 \\
+  \hline
+  Penyiapan lingkungan Colab, unduh dataset \textcite{lebel2023natural} ver. 4.0.0, dan \textit{pipeline} prapemrosesan & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & & & & & & & \\
+  \hline
+  Ekstraksi \textit{baseline} model awal, penetapan $\ell^*$, dan pengujian verifikasi alur & & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & & & & & & \\
+  \hline
+  Uji awal (\textit{pilot run}) Qwen3-4B dan sapuan bobot $\beta$ (H2) & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & & & \\
+  \hline
+  Pelatihan utama (Cosine \& NT-Xent) beserta tiga kondisi kontrol lintas \textit{seed} pada Qwen3-4B & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & & & \\
+  \hline
+  Replikasi eksperimen utama pada model pembanding (Llama-3/3.1-8B) & & & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & & & & \\
+  \hline
+  Evaluasi tugas hilir (\textit{probing} 5 \textit{seed}), analisis internal (CKA, ROI, $H$, $f$), dan uji statistik & & & & & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
+  \hline
+  Eksperimen opsional (KNF-08) serta penyusunan laporan akhir dan sidang & & & & & & & & & & & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} \\
+  \hline
+\end{tabularx}
 \end{table}
 
 % \begin{table}[h]
@@ -142,28 +142,26 @@ Pelaksanaan tugas akhir direncanakan berlangsung selama 16 minggu (satu semester
 \section{Analisis Risiko dan Rencana Mitigasi}
 \label{sec:rs_risiko}
 
-Pelaksanaan eksperimen berbasis pelatihan LLM dan analisis fMRI pada platform komputasi terbatas memiliki sejumlah risiko teknis maupun metodologis. Tabel \ref{tab:rs_risiko} merangkum identifikasi risiko beserta langkah mitigasi yang disiapkan.
+Pelaksanaan eksperimen pada platform komputasi terbatas memiliki risiko teknis dan metodologis yang dirangkum pada Tabel \ref{tab:rs_risiko}.
 
 \begin{table}[h]
-  \centering
-  \caption{Identifikasi risiko pelaksanaan tugas akhir dan rencana mitigasinya}
-  \label{tab:rs_risiko}
-  \small
-  \begin{tabularx}{\textwidth}{p{2.9cm} | p{1.6cm} | p{3.6cm} | X}
-    \hline
-    \textbf{Risiko} & \textbf{Dampak} & \textbf{Penyebab Potensial} & \textbf{Rencana Mitigasi} \\
-    \hline
-    Kuota mingguan atau batas durasi sesi Kaggle habis & Tinggi & Banyaknya kombinasi kondisi, nilai $\beta$, objektif, dan \textit{seed} melebihi batas 9--12 jam/sesi atau 30 jam/minggu. & Menerapkan penyimpanan \textit{checkpoint} otomatis setiap akhir \textit{epoch} ke Kaggle Output/Dataset agar pelatihan dapat dilanjutkan lintas sesi, serta memprioritaskan penyelesaian penuh pada model utama (Qwen3-4B) terlebih dahulu. \\
-    \hline
-    Memori GPU 16 GB tidak mencukupi (\textit{Out of Memory}) & Tinggi & Ukuran aktivasi dan gradien pada model 8B (Llama-3/3.1-8B) atau perhitungan matriks NT-Xent melampaui VRAM 16 GB. & Mengaktifkan kuantisasi 4-bit QLoRA (\texttt{bitsandbytes}), mengaktifkan \textit{gradient checkpointing}, memperkecil ukuran \textit{micro-batch} dengan \textit{gradient accumulation}, serta memendekkan panjang jendela urutan konteks. \\
-    \hline
-    Koordinat spasial ROI atau data ulangan \textit{noise ceiling} tidak lengkap & Sedang & Perbedaan format berkas atlas permukaan korteks antarpartisipan pada berkas turunan dataset. & Menggunakan urutan hierarki ROI \textit{a priori} berdasarkan literatur (auditori primer $\rightarrow$ STS $\rightarrow$ MTG/ITG \& ATL $\rightarrow$ IFG) untuk perhitungan skor $H$, serta menggunakan korelasi Pearson mentah $\rho_v$ apabila $c_v$ tidak tersedia. \\
-    \hline
-    Skor tugas hilir semantik tidak meningkat secara signifikan & Sedang & Sinyal BOLD fMRI beresolusi temporal rendah ($2{,}0\text{ s}$) memberi sinyal supervisi yang halus bagi LLM berukuran miliaran parameter. & Analisis internal pada RM3 (pergeseran lapisan CKA, perubahan ROI, dan penurunan porsi fitur tingkat rendah $f$) tetap memberikan temuan ilmiah yang bernilai; hasil nol (\textit{null result}) pada tugas hilir dilaporkan secara objektif beserta analisis penyebabnya. \\
-    \hline
-    Waktu pengerjaan mendekati batas akhir semester & Sedang & Keterlambatan pada tahap kalibrasi awal atau antrean komputasi di akhir periode eksperimen. & Memangkas seluruh komponen opsional sesuai KNF-08, meliputi ablasi per \textit{attention head} (KF-12), model tambahan (Mistral-7B), ablasi objektif sekunder MSE, dan validasi lintas dataset \textit{Narratives}. \\
-    \hline
-  \end{tabularx}
+\centering
+\caption{Identifikasi risiko pelaksanaan tugas akhir dan rencana mitigasinya}
+\label{tab:rs_risiko}
+\footnotesize
+\begin{tabularx}{\textwidth}{p{2.9cm} | p{1.4cm} | p{3.6cm} | X}
+  \hline
+  \textbf{Risiko} & \textbf{Dampak} & \textbf{Penyebab Potensial} & \textbf{Rencana Mitigasi} \\
+  \hline
+  Alokasi \textit{Compute Units} bulanan atau batas durasi sesi Google Colab Pro habis & Tinggi & Banyaknya kombinasi kondisi, nilai $\beta$, objektif, dan \textit{seed} melebihi batas 24 jam per sesi atau menguras 100 \textit{Compute Units} per bulan. & \textit{Checkpoint} otomatis tiap akhir \textit{epoch} ke Google Drive agar pelatihan dapat dilanjutkan lintas sesi, \textit{runtime} segera dimatikan setelah selesai, dan model utama (Qwen3-4B) diselesaikan lebih dahulu. \\
+  \hline
+  Memori GPU (16--24 GB) tidak mencukupi (\textit{Out of Memory}) & Tinggi & Aktivasi dan gradien model 8B atau matriks NT-Xent melampaui VRAM (khususnya T4 16 GB). & QLoRA 4-bit (\texttt{bitsandbytes}), presisi campuran (\texttt{fp16}/\texttt{bf16}), \textit{gradient checkpointing}, \textit{micro-batch} lebih kecil dengan \textit{gradient accumulation}, konteks lebih pendek, atau beralih ke L4 (24 GB). \\
+  \hline
+  Koordinat spasial ROI atau data ulangan \textit{noise ceiling} tidak lengkap & Sedang & Perbedaan format berkas atlas permukaan korteks antarpartisipan pada berkas turunan dataset. & Urutan hierarki ROI \textit{a priori} (auditori primer $\rightarrow$ STS $\rightarrow$ MTG/ITG \& ATL $\rightarrow$ IFG) untuk skor $H$, dan korelasi Pearson mentah $\rho_v$ bila $c_v$ tidak tersedia. \\
+  \hline
+  Skor tugas hilir semantik tidak meningkat secara signifikan & Sedang & Sinyal BOLD beresolusi temporal rendah ($2{,}0\text{ s}$) memberi supervisi halus bagi LLM berukuran miliaran parameter. & Analisis internal RM3 (CKA, perubahan ROI, dan penurunan $f$) tetap bernilai ilmiah, dan hasil nol (\textit{null result}) pada tugas hilir dilaporkan objektif beserta analisis penyebabnya. \\
+  \hline
+  Waktu pengerjaan mendekati batas akhir semester & Sedang & Keterlambatan kalibrasi awal atau antrean komputasi di akhir periode. & Komponen opsional direduksi sesuai KNF-08: ablasi \textit{head} (KF-12), Mistral-7B, ablasi MSE, dan \textit{Narratives}. \\
+  \hline
+\end{tabularx}
 \end{table}
-
-Dengan adanya rancangan tahapan implementasi, protokol verifikasi dan validasi statistik, jadwal kerja terstruktur, serta langkah mitigasi risiko pada bab ini, pelaksanaan eksperimen diharapkan dapat berjalan terukur dan menghasilkan pembuktian yang valid terhadap seluruh rumusan masalah penelitian.
